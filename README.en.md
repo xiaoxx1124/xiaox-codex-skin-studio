@@ -1,92 +1,115 @@
-# HeiGe Codex Skin Studio
+# Xiaox Codex Skin Studio
 
-<p align="center">
-  <a href="./README.md">中文</a> · <strong>English</strong>
-</p>
+A local skin switcher for **Codex Desktop** and **WorkBuddy (Tencent CodeBuddy Desktop)**. Themes are injected at runtime over loopback Chrome DevTools Protocol; `app.asar`, application binaries and signature resources are never modified, and the native UI can be restored at any time.
 
-<div align="center">
+This repository is a personal fork of [HeiGe Codex Skin Studio](https://github.com/HeiGeAi/heige-codex-skin-studio) `5.5.18`, currently at **0.5.6**. Fork changes are logged in [FORK-README.md](FORK-README.md). Upstream code is MIT; this fork keeps MIT for code only — artwork is not covered, see [Attribution and licensing](#attribution-and-licensing).
 
-**Your coding window should look the way you like.**
+## How it works
 
-One image becomes one theme. After install, switching skins is a single click in the top menu, and one click restores the official UI.
+Both clients are Electron apps with their UI bundled into `app.asar`. Repacking breaks the signature, has to be redone on every client update, and can trip integrity checks.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-black)
-![Codex Desktop](https://img.shields.io/badge/Codex-Desktop-10a37f)
+This project takes the other road: launch the client with debugging enabled on a loopback address, then inject a theme stylesheet into the renderer over CDP. The client itself is untouched, and removing the injection returns the native UI.
 
-</div>
+The tradeoff is re-injection on every launch, so a keeper (a Windows scheduled task or a detached process) holds the session and re-discovers the same window after a reload, a DOM remount, or a dropped CDP connection.
 
-> ## 🆕 5.5.15 update: a native dual-product launcher for macOS
->
-> Every macOS install now includes the standalone `HeiGe 皮肤启动器`. It can open or close the current Codex and WorkBuddy skins independently, repair both products in one click, and open isolated diagnostics. After a reboot, client update, or lost skin session, clicking the launcher restores the most recently used skin without rerunning terminal commands.
->
-> This release also hardens WorkBuddy surfaces. Permission prompts, task archive dialogs, expert summons, and related confirmations now keep a solid theme background, with the remaining file-management dropdowns covered as well.
+## Features
 
-> ## 🆕 Major update: WorkBuddy (Tencent CodeBuddy Desktop) is now supported
->
-> The same engine now skins WorkBuddy, a popular AI coding tool made in China. On Windows, a detached keeper keeps the selected theme applied across reloads and Studio exits, with instant switching and one-click restore to the native UI. See the [WorkBuddy section](#workbuddy-tencent-codebuddy-desktop).
+- **Two targets**: pick Codex or WorkBuddy at the top of the window. Theme libraries, session state and operation logs stay isolated per product
+- **<!-- heige-bundled-theme-count -->13 built-in presets**: listed below, with previews verified against source-image and PNG digests
+- **Your own themes**: drop in a PNG／JPEG／WebP and get a palette plus backdrop
+- **Theme center**: reachable from the client's top menu; controls opacity, readability and backdrop layout
+- **Online library**: the DreamSkin catalog with search, sort, paging, preview and install. It only loads when you click, never on startup
+- **Update management**: version takeover, ignore, pin, install an older build or downgrade — each behind an explicit confirmation
+- **Reversible**: pause, resume, or restore the native UI
 
-## What it is
+## Built-in themes
 
-A local skin switcher for OpenAI Codex Desktop. It injects themes at runtime through loopback Chrome DevTools Protocol (`127.0.0.1:9341`) and never modifies `app.asar`, application binaries, or signature resources. Sidebar, suggestion cards, and the composer stay fully native and interactive.
+| Family | Themes |
+| --- | --- |
+| High detail | `miku-488137` |
+| Genshin Impact | `genshin-dawn` · `genshin-night` |
+| Wuthering Waves | `wuthering-echo` · `wuthering-tide` |
+| Naruto | `naruto-hokage` · `naruto-sasuke` |
+| Love and Deepspace | `deepspace-dawn` · `deepspace-star` |
+| Dragon Ball | `dragonball-nimbus` · `dragonball-super-saiyan` |
+| Easter egg | `dalao-dianyan` |
+| Light readable | `caishen-readable` |
 
-- **One-click switching**: a 🎨 menu appears at the top of Codex; every installed theme and the native UI switch instantly, with light/dark appearance synced automatically.
-- **One image, one theme**: any PNG, JPG, JPEG, or WebP becomes a full skin (palette + backdrop).
-- **AI-generated themes**: hand `output/heige-codex-skin-studio.skill` to Codex and say "generate a cyberpunk hero image, then turn it into a skin". No extra API key needed.
-- **<!-- heige-bundled-theme-count -->13 built-in presets**: the high-detail `Miku 488137`, two lightweight themes each for Genshin Impact, Wuthering Waves, Naruto, and Love and Deepspace, two Dragon Ball themes, a public-safe `Caishen Readable` light theme, plus one easter-egg preset.
-- **Optional pet**: the package ships an independent `Miku Future` animated desktop pet. Installing it is your call.
-- **Native macOS launcher**: every macOS install creates or upgrades `$HOME/Applications/HeiGe 皮肤启动器.app`. Click its Miku icon after a reboot, a Codex update, or a native launch to start or safely relaunch official Codex Desktop with loopback CDP and restore the most recent non-native theme.
-- **User-controlled persistence**: the top-menu switch is the only supported way to enable next-launch persistence. Turning it off keeps the current session skinned and restores the native UI on the next launch.
-- **Readability by default**: at the default slider value of 50, final and in-progress assistant responses use one consistent 90% theme-aware surface with balanced inset spacing. The Theme Center switch can turn it off, and the implementation avoids live blur, shadows, observers, scroll listeners, and background requests.
-- **UI transparency**: the Theme Center slider ranges from 0 to 100, with 50 preserving the original appearance; higher values reveal more background while mask opacity stays at or above 60%. Disabling readability still leaves responses fully transparent. Preferences persist locally and sync across windows. It applies to every Codex theme; the WorkBuddy skin does not show the slider.
+Sources and redistribution status are recorded per file in [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md); verify with `node scripts/check-asset-provenance.mjs --check`.
 
-## Quick start
+## Persistence semantics
 
-macOS (requires an installed Codex Desktop):
+- The top-menu persist switch is the only supported way to enable persistence
+- Turning it off keeps the current session skinned and restores the native UI on the next launch
+- To re-enable: open the launcher to restore the current session, then switch persistence back on in the top menu
+- Saying "enable HeiGe skin" to Codex goes through the same supported path
+- `scripts/windows/enable-skin.bat` affects the current session only and never creates a persist task
+- `scripts/enable-persist.command` is deprecated and exits non-zero when called directly
 
-```bash
-open "<repo-path>/scripts/install.command"
+## Your own uploads
+
+- New menu uploads become durable user themes in the per-product user theme library
+- The legacy `custom-upload` entry stays a local compatibility slot and no longer accepts new content
+- New uploads no longer write to the shortcut slot; the user theme library is authoritative
+
+## Getting started
+
+### Windows
+
+No prebuilt EXE is committed. Build it:
+
+```powershell
+npm ci
+npm run build:exe
 ```
 
-The installer also registers the local launcher with macOS LaunchServices. To restore the skin for the current session later:
+The output under `output/` targets Windows 10／11 x64 and bundles a Node runtime. Local builds are unsigned; check the adjacent SHA-256 and build record. The supported entry points are `scripts/windows/apply.ps1`, `scripts/windows/enable-skin.bat` and `scripts/windows/restore.ps1` — bypassing them and running the Node CLI directly is refused by design.
+
+### macOS
 
 ```bash
-open "$HOME/Applications/HeiGe 皮肤启动器.app"
+git clone <this repository>
+cd heige-codex-skin-studio
+./scripts/install.command
 ```
 
-The launcher uses the stable installation tree, does not download code, request administrator rights, create a new login item, or change `persistenceEnabled` to `true`. Failures produce a native macOS alert and a size-limited local `launcher.log`. Its local ad hoc signature detects bundle tampering, but it is not an Apple Developer ID signature or notarization.
+The installer creates a standalone skin launcher that toggles Codex and WorkBuddy skins independently and offers one-click repair plus diagnostics.
 
-Windows: run `scripts\windows\install.bat`, then use `scripts/windows/apply.ps1`, the session-only compatibility entry `scripts/windows/enable-skin.bat`, `scripts/windows/pause.ps1`, `scripts/windows/resume.ps1`, `scripts/windows/restore.ps1`, and `scripts/windows/enable-loopback.bat` if a Store/MSIX session reports AppContainer loopback isolation. Microsoft Store/MSIX activation and loopback exemption are implemented but still pending live-machine validation. Windows feature status, known issues, and self-service troubleshooting (Chinese) are in [docs/windows-compat.md](docs/windows-compat.md).
+### CLI
 
-Applying a skin quits Codex normally and relaunches it with a local debug port, so save your work first. A system Node runtime must be Node.js 22 or newer.
+Requires **Node.js 22 or newer**.
 
-## Make your own theme
+```bash
+node src/cli.mjs doctor
+node src/cli.mjs status
+node src/cli.mjs list
+node src/cli.mjs apply
+```
 
-1. Upload any image through the 🎨 menu ("＋ 自定义图片"): new menu uploads are saved as durable user themes, with colors and appearance picked automatically. The legacy `custom-upload` path is a local compatibility slot; new uploads no longer use that slot as authoritative storage.
-2. Run `customize.command` to turn an image into a full saved theme.
-3. Give the `.skill` package to Codex and let it generate the artwork and build the theme end to end.
+## Development
 
-Ready-to-copy image prompts live in the [theme prompt gallery](docs/theme-prompts.md) (Chinese). Share your results in the [showcase discussions](https://github.com/HeiGeAi/heige-codex-skin-studio/discussions).
+There are no third-party runtime dependencies; every dependency is a development dependency used for tests and deterministic packaging.
 
-## WorkBuddy (Tencent CodeBuddy Desktop)
+```bash
+npm test
+npm run test:fork
+node scripts/check-asset-provenance.mjs --check
+```
 
-The same engine reskins WorkBuddy through loopback CDP on `127.0.0.1:9342` (separate from Codex's 9341). On Windows, Xiaox Studio starts a detached keeper after applying a theme. The keeper survives Studio shutdown, reinjects after renderer reloads, and reconnects after the CDP session closes. Pause and restore stop only that recorded keeper. A full WorkBuddy exit requires applying again while the client is closed so Studio can relaunch it with the verified debug connection. On macOS, command-line and launcher skinning remain session-only because the local `file://` renderer sends `Origin: null`; neither platform opens that origin to the control server. Requires system Node.js 22+. WorkBuddy 5.3.11 was verified live on macOS; Windows is verified with WorkBuddy 5.11.3 in the current fork.
+## Known limits
 
-## Honest notes
+- The client must allow a loopback debugging connection. Port 9341 serves Codex, 9342 serves WorkBuddy. Loopback CDP is unauthenticated, so local same-user processes remain inside the threat boundary — see [SECURITY.md](SECURITY.md)
+- Windows Store／MSIX clients with loopback isolation need `scripts/windows/enable-loopback.bat` once; live validation for that channel is still pending
+- WorkBuddy minimizes to the tray on window close; quit it fully before applying a skin
+- Major client upgrades may require adaptation of launch flags, target detection or selectors
+- The online library depends on a third-party catalog service
 
-- Loopback CDP is unauthenticated; local same-user processes remain inside the threat boundary. See [SECURITY.md](SECURITY.md).
-- The macOS launcher attempts one narrowly gated recovery only for a static `LOCK_CHAIN_CORRUPT` state root. It refuses recovery while related services, processes, or a foreign CDP listener are active, preserves a timestamped whole-root backup, restores only strictly validated state and user themes, and never loops indefinitely.
-- macOS has dated live-machine evidence. Windows is covered by cross-PowerShell automation, while Microsoft Store/MSIX remains pending live validation.
-- Future Codex Desktop changes to startup arguments, renderer structure, or selectors may require adaptation.
-- Background missing or colors broken after an update? Run the [DOM compatibility canary](docs/compat-canary.md) and attach its output to your issue.
-- Full manual (CLI, theme JSON schema, persistence semantics, FAQ): [docs/manual.md](docs/manual.md) (Chinese).
+## Attribution and licensing
 
-## License and assets
+**Upstream**: [HeiGe Codex Skin Studio](https://github.com/HeiGeAi/heige-codex-skin-studio) `5.5.18` by HeiGeAi (Blake Xu). This fork modifies that code and keeps some of its naming and design.
 
-Code is under the [MIT License](LICENSE). The license covers software code only and grants no rights to characters, trademarks, or third-party artwork. Per-file provenance lives in [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md); release boundaries in [NOTICE.md](NOTICE.md).
+**Code license**: [MIT](LICENSE), Copyright (c) 2026 HeiGeAi (Blake Xu). Fork additions are MIT as well.
 
-Built by [HeiGeAi](https://github.com/HeiGeAi). More open-source projects on the org page.
+**Artwork is outside MIT**. Character art, theme images, icons and screenshots remain with their respective rights holders, and most have no verifiable license chain. Per-file status lives in [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md) and [NOTICE.md](NOTICE.md). Obtain permission or substitute original artwork before redistributing or using commercially.
 
----
-
-**If you like it, star it. When your skin looks good, post a screenshot in the [showcase](https://github.com/HeiGeAi/heige-codex-skin-studio/discussions).**
+**Unofficial**: not affiliated with, endorsed by, or sponsored by OpenAI, Crypton Future Media, miHoYo／HoYoverse, Kuro Games, Shueisha or Papergames. No commercial license is granted.

@@ -1,31 +1,36 @@
-# HeiGe Codex Skin Studio
+# Xiaox Codex Skin Studio
 
-> OpenAI Codex Desktop 本机换肤工具：一张图片生成一个主题，顶部菜单即时切换，并由用户明确控制下次启动是否继续启用。
+> Codex Desktop 与 WorkBuddy（腾讯 CodeBuddy 桌面端）的本机换肤工具，二改自 HeiGe Codex Skin Studio 5.5.18。本文件是供 AI 索引的事实摘要，完整说明见 README.md。
 
-## 已验证产品契约
+## 工作方式
 
-- 通过本机回环 CDP 注入，不修改 `app.asar`、应用二进制或签名资源。
-- 常驻开关采用方案 1：关闭后本次继续使用；下次启动恢复原生界面。
-- 顶部菜单「皮肤常驻」开关是唯一受支持的开启常驻入口。想再次常驻时，先打开「HeiGe 皮肤启动器」恢复当前会话，再在顶部菜单显式打开常驻开关。
-- 每次 macOS 安装都会在 `$HOME/Applications` 生成或升级 Schema 5 原生「HeiGe 皮肤启动器」，包含 arm64 与 x86_64 universal AppKit 二进制、Miku 图标、本地 ad hoc 完整性签名和 LaunchServices 注册。
-- 启动器用 Codex 与 WorkBuddy 两张产品卡片显示各自最近皮肤，不在面板内选择主题。每张卡可打开或关闭当前产品皮肤；关闭只暂停当前会话并保留最近主题和常驻选择。底部「一键修复」会重启已安装产品并恢复各自最近皮肤。
-- macOS 启动器走专用 `launcher-state.command`、`launch-skin.command`、`close-skin.command`、`repair-skin.command` 与版本绑定的内部路由，不联网下载、不提权、不创建登录项。Codex 固定使用 9341，WorkBuddy 固定使用 9342。失败在卡片内显示并可重试，诊断保存在产品各自受限、轮转的日志中。
-- 启动器只对明确的静态 `LOCK_CHAIN_CORRUPT` 尝试一次安全恢复：先证明相关服务、进程和外来 CDP listener 均不活跃，严格校验状态与用户主题，再整体备份旧状态根并重建。普通锁竞争、陌生内容或二次失败都会停止。
-- `apply` 与兼容名 `enable-skin` 都只恢复当前会话；`pause`、`resume`、`restore` 与只读 `status`、`doctor` 语义分离。
-- `enable-persist.command` 是弃用的非零退出入口，不是常驻开关的替代入口。
-- 顶部「自定义图片」菜单新上传会写入本机用户主题库，成为正式用户主题并记入启动器。只有旧版 `custom-upload` 是 renderer 本地兼容槽；新上传不再以该快捷槽作为权威存储。
-- Windows 生命周期操作使用 `scripts/windows` 下对应的 `.ps1` 或 `.bat`；直接 Node CLI 不负责 Windows Store/MSIX 激活或进程重启。商店版回环隔离使用一次性 `scripts/windows/enable-loopback.bat`，不在每次 apply 时申请管理员权限。
-- macOS 有自动化与日期化真机证据；Windows 有 Windows PowerShell 5.1、PowerShell 7、32 位解析和隔离任务自动化，Microsoft Store/MSIX 真机待验证。
-- 使用系统 Node 时要求 Node.js 22 或更新版本。生产安装不含 npm 运行时依赖；开发依赖仅用于测试与确定性打包。
-- CDP 即使绑定 `127.0.0.1` 仍无认证，本机同权限进程属于威胁边界。未来 Codex Desktop 变化仍可能要求兼容适配。
-- 同一引擎支持给腾讯 CodeBuddy 桌面端（WorkBuddy）换肤：Windows Studio 与 CLI 固定使用端口 9342，macOS 入口是 `scripts/workbuddy-apply.command` 与 `scripts/workbuddy-restore.command`。Windows Studio 应用后由独立隐藏守护维持，关闭 Studio、页面重载和 CDP 重连后继续补注入；完整退出 WorkBuddy 后需在关闭状态重新应用。macOS 命令行与启动器仍为一次性皮肤。两条路径都未向 `file://` renderer 开放 `Origin: null` 控制通道。macOS 真机验证（WorkBuddy 5.3.11）；Windows 真机验证（WorkBuddy 5.11.3，13 套主题逐项渲染与遮挡检查）。
+- 通过本机回环 Chrome DevTools Protocol 向渲染进程注入主题 CSS，不修改 `app.asar`、应用二进制或签名资源。
+- 调试端口固定：Codex 9341，WorkBuddy 9342。
+- 运行时无第三方 npm 依赖，全部依赖为开发依赖，用于测试与确定性打包。
+- 要求 Node.js 22 或更新版本。
 
-## 核心页面
+## 常驻语义
 
-- [项目主页](https://github.com/HeiGeAi/heige-codex-skin-studio)：真机效果、快速开始与使用须知。
-- [完整手册](https://github.com/HeiGeAi/heige-codex-skin-studio/blob/main/docs/manual.md)：安装细节、生命周期语义、命令行、主题格式与全部 FAQ。
-- [主题提示词库](https://github.com/HeiGeAi/heige-codex-skin-studio/blob/main/docs/theme-prompts.md)：8 套可直接复制的背景生图提示词与晒图指引。
-- [晒图区](https://github.com/HeiGeAi/heige-codex-skin-studio/discussions)：用户主题展示与交流。
-- [安全边界](https://github.com/HeiGeAi/heige-codex-skin-studio/blob/main/SECURITY.md)：CDP、控制接口与漏洞报告方式。
-- [素材来源](https://github.com/HeiGeAi/heige-codex-skin-studio/blob/main/ASSET_PROVENANCE.md)：逐文件来源和授权核验状态。
-- [发布下载](https://github.com/HeiGeAi/heige-codex-skin-studio/releases)：`.skill` 与源码发布。
+- 顶部菜单的常驻开关是唯一受支持的开启入口。
+- 关闭开关后本次继续使用；下次启动恢复原生界面。
+- 恢复常驻的顺序：先打开启动器恢复当前会话，再在顶部菜单重新打开常驻开关。
+- `scripts/windows/enable-skin.bat` 只对当前会话生效，不创建常驻任务。
+- `scripts/enable-persist.command` 已弃用，直接运行以非零退出码失败。
+
+## 主题存储
+
+- 新上传会保存为正式用户主题，进入本机用户主题库，按产品隔离。
+- 旧版的 `custom-upload` 仅作为本地兼容槽读取，不再接收新内容。
+- 新上传不再写入快捷槽，本机用户主题库是权威存储。
+
+## 边界
+
+- 回环 CDP 无认证，同权限的本机进程仍在威胁边界内；详见 SECURITY.md。
+- Windows Store／MSIX 客户端的真机验证待补充，回环隔离时需先运行 `scripts/windows/enable-loopback.bat`。
+- Windows 生命周期操作走 `scripts/windows/apply.ps1`、`scripts/windows/enable-skin.bat`、`scripts/windows/restore.ps1`，绕过包装直接调用 Node CLI 会被安全拒绝。
+
+## 许可
+
+- 代码为 MIT，Copyright (c) 2026 HeiGeAi (Blake Xu)。
+- 主题图与角色素材不在 MIT 范围内，逐项状态见 ASSET_PROVENANCE.md 与 NOTICE.md。
+- 与 OpenAI、Crypton Future Media、miHoYo／HoYoverse、Kuro Games、Shueisha、Papergames 无隶属或背书关系。
