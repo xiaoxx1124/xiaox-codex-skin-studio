@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-19",
+  "archive": {
+    "name": "heige-codex-skin-studio-main.zip",
+    "sha256": "3188139cc96992b52c90cdbc76a6288e6ede62d480434be4269c9420bb1a8d86",
+    "entryCount": 355,
+    "fileCount": 312,
+    "upstreamVersion": "5.5.18",
+    "commit": null,
+    "commitNote": "Source ZIP contains no Git history; commit not established."
+  },
+  "excludedDirectories": [
+    "node_modules",
+    ".git",
+    ".inspection",
+    ".worktrees",
+    ".staging",
+    ".superpowers"
+  ],
+  "excludedFiles": [
+    "SOURCE-BASELINE.json",
+    "dreamskin-api-sample.json",
+    "*.log"
+  ],
+  "currentFileCount": 334,
+  "changes": [
+    {
+      "path": ".gitignore",
+      "change": "modified",
+      "originalSha256": "edbeb1a11a70ffabff5a9dde64df0f7f417b064e23d0f874a948b02b515af73a",
+      "sha256": "f7d282219cae3032bd6d619464f7046b404d9c26e5cccb3693e8d000b115c011"
+    },
+    {
+      "path": "dependency-audit.json",
+      "change": "added",
+      "sha256": "216d879b3231b1609e41f727091360a235207d22e146b85ec1abb14708ae64dd"
+    },
+    {
+      "path": "FORK-README.md",
+      "change": "added",
+      "sha256": "4d1e812ff283047d1a2a33091a8704effe48527617761b86c636df2e2e79c7c7"
+    },
+    {
+      "path": "package-lock.json",
+      "change": "modified",
+      "originalSha256": "ee8b7831592c9e2a8b0bfb0b9b111b298e69a6d8c050b8ccf0ce2a651e099095",
+      "sha256": "4bf11f85923687298aa2864814e2b2b73c6961113c80f6330c0fac6debe549de"
+    },
+    {
+      "path": "package.json",
+      "change": "modified",
+      "originalSha256": "299f4aa397e5758dcebfba5fcec7a5ebcbfb7e4ba2e3e7049050eb4fd4d85cba",
+      "sha256": "b7c163eefd06f2b09a2c4c9c40fde0b6d975cc7a396f890c650622a097c7141f"
+    },
+    {
+      "path": "scripts/skill-package-manifest.json",
+      "change": "modified",
+      "originalSha256": "e83723c6ef753d4800ad28754932dbabd4db803413921e5c2dd9250916100840",
+      "sha256": "35d98832caf454b997c779656cc17f92dd254b6bad7efe1fddf24c959c377431"
+    },
+    {
+      "path": "scripts/windows/enable-loopback.bat",
+      "change": "modified",
+      "originalSha256": "382edc864f47ade6e7ba38b2ad81ded82714e7400ba6482126706bd153d748b0",
+      "sha256": "bf0dec5526e4b88976532ae6ec50448a855df59d625be320f7c738d5e038c445"
+    },
+    {
+      "path": "scripts/windows/enable-loopback.ps1",
+      "change": "modified",
+      "originalSha256": "43d865fc78b5799effde5c1055ccccef0fe12c20567dbdd95b88aeac51413492",
+      "sha256": "822071e0348615dad681f62978a841599d86a12f536b4751c21478d8af779591"
+    },
+    {
+      "path": "SECURITY-AUDIT-FORK.md",
+      "change": "added",
+      "sha256": "0173dcd437313c1133b35f8d6c0bf6bd286252d331b8f261de06169e61849638"
+    },
+    {
+      "path": "src/bounded-fetch.mjs",
+      "change": "added",
+      "sha256": "68b6652f6caa15cb72a17103e9cc7bbe5c6fad84a285b79a35a4230b9cab490f"
+    },
+    {
+      "path": "src/cli.mjs",
+      "change": "modified",
+      "originalSha256": "d6f43106acdea755351f40804e9ffb6531b7a4a0dbf5493ffb78c1bcf665be43",
+      "sha256": "27e7fc21052a3025a0c34831ae574e83a608bfb1e3924eb83f8bdeb5c647073a"
+    },
+    {
+      "path": "src/community-themes.mjs",
+      "change": "added",
+      "sha256": "67113da1dd4b24456e9535bf7cd7f6a0800779fd2d3b9b6d6ef10e76d8daed8c"
+    },
+    {
+      "path": "src/community-zip.mjs",
+      "change": "added",
+      "sha256": "c3c55a31a8530f6aa2ba1857fdeb6a2e5295beda05b17301c8ad28241bad168c"
+    },
+    {
+      "path": "src/control-server.mjs",
+      "change": "modified",
+      "originalSha256": "352be283cf4d68f0bab6a9e5277a6d5e9585b7e31a22366d3309db254ade396a",
+      "sha256": "b572d5d2f1c9b07099401513ed1e7b414aa06a8f7c11489ae17980d5a070f97a"
+    },
+    {
+      "path": "src/managed-updates.mjs",
+      "change": "added",
+      "sha256": "96094f1c2e65f42722ec2308b6664a7c36c63f54115db3aafd99ce162ef6d00f"
+    },
+    {
+      "path": "src/skin-menu.mjs",
+      "change": "modified",
+      "originalSha256": "9ddf00fa9c3ffca456e870810230eda4235f7ce501b9a55baa64262a6a2560b0",
+      "sha256": "5779d54b05c2aee4244658788a8159b9f90c8a1b21faa73a139d06755d4bbb7b"
+    },
+    {
+      "path": "src/studio-panel.mjs",
+      "change": "added",
+      "sha256": "d58b569be74a3ef10d47db311ec84b80ff4a9a638d6ff0818f3d90d178089067"
+    },
+    {
+      "path": "src/studio-services.mjs",
+      "change": "added",
+      "sha256": "0f661a2ba7b8684ab8f86c4bc2e96bde5a53718220e359efe73416f9eee61002"
+    },
+    {
+      "path": "src/theme-center-style.mjs",
+      "change": "modified",
+      "originalSha256": "ccb1cf7f23beae90b7fad720abc950511506719f1a59b027737a1f1900e29137",
+      "sha256": "72fac3447f012195899db30477fc3fc59e6b6bf4d41f675b4fee1a413055fef7"
+    },
+    {
+      "path": "src/theme-guard.mjs",
+      "change": "added",
+      "sha256": "ed6fae1209d2774869d2ea33adc10827bb6b697d1922be568e350193445d1d0e"
+    },
+    {
+      "path": "src/theme-safety.mjs",
+      "change": "added",
+      "sha256": "6ee45a62d7f588acbc746b1808deb042f992d1c848cf32629cc23d6ab8cf5c79"
+    },
+    {
+      "path": "src/theme-store.mjs",
+      "change": "modified",
+      "originalSha256": "b664b1366fd6bc814d1eaa650696a991e7b57c4312cce6e2e345578dbcac0550",
+      "sha256": "e4d9b3293ca772406bc0b4981d95a4d19593f39ded8920dbf523106a40f7d792"
+    },
+    {
+      "path": "src/update-adapters.mjs",
+      "change": "added",
+      "sha256": "451c89e00c09b145c7c9178e9ce5cbe5d246fd7f1672ed7bd18ce8a8ea52861d"
+    },
+    {
+      "path": "src/update-check.mjs",
+      "change": "modified",
+      "originalSha256": "e05c4598e0719e70ee7c9b4f1843172b9bf0f7d31f5ef4fc69a7b45974d906ab",
+      "sha256": "cc751fbd33b1a67f0d830e304959549b9f88192bf53308f75d93ea68b212ba78"
+    },
+    {
+      "path": "test/community-themes.test.mjs",
+      "change": "added",
+      "sha256": "893c032ccdce4df223eb54596c6b2ca6655bebf9661ce01b8c4da93e55b4d494"
+    },
+    {
+      "path": "test/community-zip.test.mjs",
+      "change": "added",
+      "sha256": "614da06b6e5b491cf4ae759f54ccac4210b7e5508d4fd9f774d071691aca65b1"
+    },
+    {
+      "path": "test/loopback-elevation.test.mjs",
+      "change": "added",
+      "sha256": "8b7c8b54040aa8f413800b5e23caf6f09fa9fd28cb951e7f0b775d1e0dc41300"
+    },
+    {
+      "path": "test/managed-updates.test.mjs",
+      "change": "added",
+      "sha256": "c3f685dc46648fdf78c7bf3ee1f9b4d4e410d796460e42d393b551d3bbb21a80"
+    },
+    {
+      "path": "test/skin-menu.test.mjs",
+      "change": "modified",
+      "originalSha256": "9154b8eaa868b62cd89ceb35c44ccbfa77fe8b55b38edac8a5c63151a4a96ae0",
+      "sha256": "bcbf5fd067619121867b247fcbe06a16ac2ae05c596d9f7ecf9dbb1e17a59057"
+    },
+    {
+      "path": "test/studio-control.test.mjs",
+      "change": "added",
+      "sha256": "27d9c178d10a59479a3856dd011c4e9c6013b1447bc284aaabe0580c7ee95a70"
+    },
+    {
+      "path": "test/studio-panel.test.mjs",
+      "change": "added",
+      "sha256": "b0cc8974e2abb0fe9731ea4d0e2070027fc234ab1fb285faa0a3ff9cd62c5f3f"
+    },
+    {
+      "path": "test/theme-guard.test.mjs",
+      "change": "added",
+      "sha256": "19e321547539a24f0795cad835a78b791c577e37eb79fe4dccf361c2cbaac547"
+    },
+    {
+      "path": "test/update-adapters.test.mjs",
+      "change": "added",
+      "sha256": "53d9a57df1930388ca8c3006d617d54588d11a2383beda3dfb876edb78136454"
+    },
+    {
+      "path": "test/windows/entrypoints.test.ps1",
+      "change": "modified",
+      "originalSha256": "81ff06bfd6f0aa50374e9a1b03478eefc3b0dbbae4cf10a628839198f74e1b71",
+      "sha256": "4acb7e202b79e166b828d2bba26bb6acce136ccf77f8bd4ae5f431180a5833ae"
+    },
+    {
+      "path": "test/windows/resolver.test.ps1",
+      "change": "missing",
+      "originalSha256": "7c011572893a1031e96dc0f5070182cfa4e062743a021083abd363054d30d77a"
+    },
+    {
+      "path": "tools/inspect-fork.ps1",
+      "change": "added",
+      "sha256": "05d6e3c65d2533d9d4e3ba70d29901127760e80a21def5402db3424e3ca2d8db"
+    },
+    {
+      "path": "tools/preview-studio.mjs",
+      "change": "added",
+      "sha256": "9e51db5e6490deacc52013fc48402eea7f87b1fd78cf4f12893241974c162b3d"
+    },
+    {
+      "path": "tools/smoke-community.mjs",
+      "change": "added",
+      "sha256": "0236c06cdb5ceddb85c7c261aa59662b8f2acdea2ffff6c72c98aa765e13fd35"
+    }
+  ],
+  "validation": {
+    "nodeVersion": "v24.19.0",
+    "javascriptSyntaxFiles": 122,
+    "powerShellSyntaxFiles": 27,
+    "syntaxFailures": [],
+    "forkTestEvidence": "fork-test.log",
+    "broadRegressionEvidence": "broad-regression.log",
+    "dependencyAuditEvidence": "dependency-audit.json",
+    "liveCommunityEvidence": ".inspection/community-smoke-result.json",
+    "realClientAcceptance": "not performed"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-19",
+  "forkTests": {
+    "passed": 192,
+    "failed": 0,
+    "total": 192,
+    "command": "npm run test:fork"
+  },
+  "broadRegression": {
+    "passed": 373,
+    "failed": 6,
+    "skipped": 2,
+    "fullSuitePassed": false,
+    "total": 381
+  },
+  "dependencyAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "syntax": {
+    "nodeVersion": "v24.19.0",
+    "javascriptSyntaxFiles": 122,
+    "powerShellSyntaxFiles": 27,
+    "syntaxFailures": [],
+    "forkTestEvidence": "fork-test.log",
+    "broadRegressionEvidence": "broad-regression.log",
+    "dependencyAuditEvidence": "dependency-audit.json",
+    "liveCommunityEvidence": ".inspection/community-smoke-result.json",
+    "realClientAcceptance": "not performed"
+  },
+  "communitySmoke": {
+    "ok": true,
+    "total": 981,
+    "sourcePackageId": "ver_018ad695fbb33b12e141",
+    "nativeThemeId": "custom-skin-4ca010dce1dfe4f5",
+    "name": "晨雾山水",
+    "sourceSha256": "31136ad406d28acd5380ab6020dbf11a9c7ce947bf3bbb4318c51c4676b3f9bb",
+    "author": "GuiMing",
+    "license": "GuiMing Personal Use License 1.0",
+    "writesConfinedTo": "D:\\deepseek\\codex-ctl\\heige-codex-skin-studio\\heige-codex-skin-studio-main\\.inspection\\community-smoke-j8x5r6",
+    "realClientModified": false
+  },
+  "realClientAcceptance": "not performed",
+  "note": "Historical local results; raw transient logs and isolated downloaded themes are not included. Paths in evidence refer to the original workspace."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "libwebp dwebp",
+  "version": "1.6.0",
+  "platform": "windows-x64",
+  "sourceUrl": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0-windows-x64.zip",
+  "archiveSha256": "48886f506b21f62e4661f0f4cbfca19800897c385128e8902542d29a950c93f1",
+  "archiveEntry": "libwebp-1.6.0-windows-x64/bin/dwebp.exe",
+  "binarySha256": "17c1488bf84b7834e9aa908bb40afd0be2e55d57567d210e96336c56bb6ae993",
+  "sourceArchiveUrl": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+  "sourceArchiveSha256": "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564",
+  "license": "BSD-3-Clause and additional WebM patent grant",
+  "licenseFile": "COPYING.libwebp.txt",
+  "licenseSha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+  "patentsFile": "PATENTS.libwebp.txt",
+  "patentsSha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c",
+  "pngOutput": "The official Windows build uses the Windows Imaging Component (WIC). No additional libpng or zlib binary is redistributed.",
+  "purpose": "Decode validated WebP artwork into bounded PNG previews. Original theme bytes are preserved.",
+  "retrievedAt": "2026-11-20"
+}

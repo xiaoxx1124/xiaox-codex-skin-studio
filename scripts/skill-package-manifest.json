@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "source": "skill/heige-codex-skin-studio/SKILL.md",
+      "destination": "SKILL.md",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "skill/heige-codex-skin-studio/README.md",
+      "destination": "README.md",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "skill/heige-codex-skin-studio/scripts",
+      "destination": "scripts",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "source": "src/background-handshake.mjs",
+      "destination": "payload/src/background-handshake.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/bounded-fetch.mjs",
+      "destination": "payload/src/bounded-fetch.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/cdp-client.mjs",
+      "destination": "payload/src/cdp-client.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/cdp-loopback.mjs",
+      "destination": "payload/src/cdp-loopback.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/cli.mjs",
+      "destination": "payload/src/cli.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/codex-app.mjs",
+      "destination": "payload/src/codex-app.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/community-preview-cache.mjs",
+      "destination": "payload/src/community-preview-cache.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/community-themes.mjs",
+      "destination": "payload/src/community-themes.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/community-zip.mjs",
+      "destination": "payload/src/community-zip.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/compat-anchors.mjs",
+      "destination": "payload/src/compat-anchors.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/compat.mjs",
+      "destination": "payload/src/compat.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/constants.mjs",
+      "destination": "payload/src/constants.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/control-server.mjs",
+      "destination": "payload/src/control-server.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/controller.mjs",
+      "destination": "payload/src/controller.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/durable-write.mjs",
+      "destination": "payload/src/durable-write.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/image-metadata.mjs",
+      "destination": "payload/src/image-metadata.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/injector.mjs",
+      "destination": "payload/src/injector.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/install-transaction.mjs",
+      "destination": "payload/src/install-transaction.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/installed-app-version.mjs",
+      "destination": "payload/src/installed-app-version.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/launcher-panel-state.mjs",
+      "destination": "payload/src/launcher-panel-state.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/legacy-migration-coordinator.mjs",
+      "destination": "payload/src/legacy-migration-coordinator.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/lifecycle-helper.mjs",
+      "destination": "payload/src/lifecycle-helper.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/macos-app-repair.mjs",
+      "destination": "payload/src/macos-app-repair.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/macos-install-coordinator.mjs",
+      "destination": "payload/src/macos-install-coordinator.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/macos-install-journal.mjs",
+      "destination": "payload/src/macos-install-journal.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/macos-launch-agent.mjs",
+      "destination": "payload/src/macos-launch-agent.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/macos-launcher-recovery.mjs",
+      "destination": "payload/src/macos-launcher-recovery.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/macos-launcher.mjs",
+      "destination": "payload/src/macos-launcher.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/macos-state-root.mjs",
+      "destination": "payload/src/macos-state-root.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/managed-updates.mjs",
+      "destination": "payload/src/managed-updates.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/operation-lock.mjs",
+      "destination": "payload/src/operation-lock.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/outer-transaction-validator.mjs",
+      "destination": "payload/src/outer-transaction-validator.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/pet-installer.mjs",
+      "destination": "payload/src/pet-installer.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/process-identity.mjs",
+      "destination": "payload/src/process-identity.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/products.mjs",
+      "destination": "payload/src/products.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/render-failure.mjs",
+      "destination": "payload/src/render-failure.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/render-health.mjs",
+      "destination": "payload/src/render-health.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/resource-limits.mjs",
+      "destination": "payload/src/resource-limits.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/skin-css-workbuddy.mjs",
+      "destination": "payload/src/skin-css-workbuddy.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/skin-css.mjs",
+      "destination": "payload/src/skin-css.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/skin-menu.mjs",
+      "destination": "payload/src/skin-menu.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/state-store.mjs",
+      "destination": "payload/src/state-store.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/studio-logger.mjs",
+      "destination": "payload/src/studio-logger.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/studio-panel.mjs",
+      "destination": "payload/src/studio-panel.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/studio-services.mjs",
+      "destination": "payload/src/studio-services.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/target-classifier.mjs",
+      "destination": "payload/src/target-classifier.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/theme-center-style.mjs",
+      "destination": "payload/src/theme-center-style.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/theme-guard.mjs",
+      "destination": "payload/src/theme-guard.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/theme-safety.mjs",
+      "destination": "payload/src/theme-safety.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/theme-schema.mjs",
+      "destination": "payload/src/theme-schema.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/theme-store.mjs",
+      "destination": "payload/src/theme-store.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-adapters.mjs",
+      "destination": "payload/src/update-adapters.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-artifacts.mjs",
+      "destination": "payload/src/update-artifacts.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-catalog.mjs",
+      "destination": "payload/src/update-catalog.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-check.mjs",
+      "destination": "payload/src/update-check.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-control-cli.mjs",
+      "destination": "payload/src/update-control-cli.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-download.mjs",
+      "destination": "payload/src/update-download.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-operation-lock.mjs",
+      "destination": "payload/src/update-operation-lock.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-policy.mjs",
+      "destination": "payload/src/update-policy.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/update-protection.mjs",
+      "destination": "payload/src/update-protection.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-background.mjs",
+      "destination": "payload/src/windows-background.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-image-preview.mjs",
+      "destination": "payload/src/windows-image-preview.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-manager-bridge.mjs",
+      "destination": "payload/src/windows-manager-bridge.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-native-runtime.mjs",
+      "destination": "payload/src/windows-native-runtime.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-persistent-powershell.mjs",
+      "destination": "payload/src/windows-persistent-powershell.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-runtime.mjs",
+      "destination": "payload/src/windows-runtime.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-secure-fs.mjs",
+      "destination": "payload/src/windows-secure-fs.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-studio-community.mjs",
+      "destination": "payload/src/windows-studio-community.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-studio-skins.mjs",
+      "destination": "payload/src/windows-studio-skins.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/windows-workbuddy-skins.mjs",
+      "destination": "payload/src/windows-workbuddy-skins.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/workbuddy-keeper-client.mjs",
+      "destination": "payload/src/workbuddy-keeper-client.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "src/workbuddy-keeper.mjs",
+      "destination": "payload/src/workbuddy-keeper.mjs",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "assets/launcher",
+      "destination": "payload/assets/launcher",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "source": "assets/windows-runtime/XiaoxCodexController.exe",
+      "destination": "payload/assets/windows-runtime/XiaoxCodexController.exe",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "assets/windows-runtime/XiaoxCodexLauncher.exe",
+      "destination": "payload/assets/windows-runtime/XiaoxCodexLauncher.exe",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "assets/windows-runtime/XiaoxWorkBuddyLauncher.exe",
+      "destination": "payload/assets/windows-runtime/XiaoxWorkBuddyLauncher.exe",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "assets/windows-previews",
+      "destination": "payload/assets/windows-previews",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "source": "native/macos-launcher",
+      "destination": "payload/native/macos-launcher",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "source": "runtime/webp",
+      "destination": "payload/runtime/webp",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "source": "runtime/XiaoxCodexController.exe",
+      "destination": "payload/runtime/XiaoxCodexController.exe",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "runtime/XiaoxCodexLauncher.exe",
+      "destination": "payload/runtime/XiaoxCodexLauncher.exe",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "runtime/XiaoxWorkBuddyLauncher.exe",
+      "destination": "payload/runtime/XiaoxWorkBuddyLauncher.exe",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "runtime/windows-native.json",
+      "destination": "payload/runtime/windows-native.json",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "themes",
+      "destination": "payload/themes",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "source": "custom-pet",
+      "destination": "payload/custom-pet",
+      "recursive": true,
+      "exclude": []
+    },
+    {
+      "source": "scripts",
+      "destination": "payload/scripts",
+      "recursive": true,
+      "exclude": [
+        "build-windows-exe.mjs",
+        "check-asset-provenance.mjs",
+        "package-skill.command",
+        "package-skill.mjs",
+        "run-tests.mjs",
+        "skill-package-manifest.json",
+        "sync-derived.mjs",
+        "sync-llms.mjs",
+        "update-release-hash.mjs"
+      ]
+    },
+    {
+      "source": "LICENSE",
+      "destination": "LICENSE",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "NOTICE.md",
+      "destination": "NOTICE",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "SECURITY.md",
+      "destination": "SECURITY.md",
+      "recursive": false,
+      "exclude": []
+    },
+    {
+      "source": "ASSET_PROVENANCE.md",
+      "destination": "ASSET_PROVENANCE.md",
+      "recursive": false,
+      "exclude": []
+    }
+  ]
+}

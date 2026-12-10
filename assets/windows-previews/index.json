@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "width": 480,
+  "height": 300,
+  "themes": [
+    {
+      "id": "caishen-readable",
+      "sourcePath": "themes/caishen-readable/hero.webp",
+      "sourceSha256": "657a9ad8061edcf890b54a9147f97b713ca96ccd1e7ad8a5c6cc86041a1c1506",
+      "previewPath": "assets/windows-previews/caishen-readable.png",
+      "previewSha256": "b83751175461b04656edece6c33e71361aea12adbdb090f3a8bdb8f4d854cb78",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "dalao-dianyan",
+      "sourcePath": "themes/dalao-dianyan/hero.webp",
+      "sourceSha256": "489390d9ad49c303438187735e827620778b4e84cb036a8d884d1792ab3ec33e",
+      "previewPath": "assets/windows-previews/dalao-dianyan.png",
+      "previewSha256": "219607c00e03933f1d6646365a08123d5305262954fde9aac6feb28ede79c693",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "deepspace-dawn",
+      "sourcePath": "themes/deepspace-dawn/hero.webp",
+      "sourceSha256": "8d0b6d47bcbc6d39ecc91a897742b211fa58be8b0b9f8334c612dbeb8026089e",
+      "previewPath": "assets/windows-previews/deepspace-dawn.png",
+      "previewSha256": "cc49266bf48f9394ac0d37177fe4f9762060fa937bfd505d810122f9296c5cdb",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "deepspace-star",
+      "sourcePath": "themes/deepspace-star/hero.webp",
+      "sourceSha256": "f54f01c3190e0a40984de0d16913681870f2f457fd3f8a0a4c998a89a2928fc0",
+      "previewPath": "assets/windows-previews/deepspace-star.png",
+      "previewSha256": "78cb100afb46dbf57a7e8beb2f5146ce6c4db2cfef048c869a24a8226b35cf36",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "dragonball-nimbus",
+      "sourcePath": "themes/dragonball-nimbus/hero.webp",
+      "sourceSha256": "b57f16fb42e67d0255c48e6039a34ac5e3e987773437545b5a7da486b16bbc4f",
+      "previewPath": "assets/windows-previews/dragonball-nimbus.png",
+      "previewSha256": "f77d9e790a163036f1e07527c9d17f6a4d15682e5beafc04d4c226b30bc6f617",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "dragonball-super-saiyan",
+      "sourcePath": "themes/dragonball-super-saiyan/hero.webp",
+      "sourceSha256": "9b05d1b74abc7936ed2d4f5b80f1aa9f284dd0e5dd7817c2ce7d7a1e52ea473e",
+      "previewPath": "assets/windows-previews/dragonball-super-saiyan.png",
+      "previewSha256": "05646eb745ca2101775c5f12d76485ef59890c91a0d4a9ffeb3b724fc3ce56d4",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "genshin-dawn",
+      "sourcePath": "themes/genshin-dawn/hero.webp",
+      "sourceSha256": "75f0ceb98028492d88bdeca77da955a1b9d06d09b2dddb0cc3a5301c91621773",
+      "previewPath": "assets/windows-previews/genshin-dawn.png",
+      "previewSha256": "141b66f3c4cdffc1872f7a435064fe3ed8e319aa5a187bdb184696039149a584",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "genshin-night",
+      "sourcePath": "themes/genshin-night/hero.webp",
+      "sourceSha256": "67471c344600b94bd3379afae8f2c495ae47b91992debe53e24fe64032dd2818",
+      "previewPath": "assets/windows-previews/genshin-night.png",
+      "previewSha256": "058fb25293a5ff7a715cb00d878e7b5a91fb21e8ddd8b7ee4caac0c8b5570fa3",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "miku-488137",
+      "sourcePath": "themes/miku-488137/hero.webp",
+      "sourceSha256": "bf9eff92044479c804c2ca6fc5b44008081eb59092e1cb5232aeb7f4b89afc26",
+      "previewPath": "assets/windows-previews/miku-488137.png",
+      "previewSha256": "323a44dbe0a044ac26aff629803b58bc14d9906539f17b120f5c61e84fcf315a",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "naruto-hokage",
+      "sourcePath": "themes/naruto-hokage/hero.webp",
+      "sourceSha256": "716ff86f626f02e6cd935b650fabeff6c185173eaa25e14e6f1490c4d32d3362",
+      "previewPath": "assets/windows-previews/naruto-hokage.png",
+      "previewSha256": "f28d6203f50dd000feadaed5f00d86d42f59c50d6e7c5a6a38ad90155a6e0fd3",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "naruto-sasuke",
+      "sourcePath": "themes/naruto-sasuke/hero.webp",
+      "sourceSha256": "e0b3a5cae4b4406a2168cda84c0723299ff6c0280e5e90e5eba58c7b989753b5",
+      "previewPath": "assets/windows-previews/naruto-sasuke.png",
+      "previewSha256": "e586a6fcf18688ef268e6e23f59d91ca5d9bc2909b9572c8ac7f8ea499c4002c",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "wuthering-echo",
+      "sourcePath": "themes/wuthering-echo/hero.webp",
+      "sourceSha256": "d85fabf57ce3ceed3e3f8279898136469b65495c4379f9f471402d3c9541beed",
+      "previewPath": "assets/windows-previews/wuthering-echo.png",
+      "previewSha256": "a1fc3952a0fbe912a01449cea137f3073b535046bcf904f07f3b7893db491892",
+      "width": 480,
+      "height": 300
+    },
+    {
+      "id": "wuthering-tide",
+      "sourcePath": "themes/wuthering-tide/hero.webp",
+      "sourceSha256": "635ca6e909ece47f426344720599745e07ec324bb68fb17dca0dc672b09162fd",
+      "previewPath": "assets/windows-previews/wuthering-tide.png",
+      "previewSha256": "23af9d7a0a44fc06edc312f6fc8ada1df0209f81178fe972427689aa689567f9",
+      "width": 480,
+      "height": 300
+    }
+  ]
+}

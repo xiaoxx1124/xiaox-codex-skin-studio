@@ -1,0 +1,38 @@
+{
+  "name": "heige-codex-skin-studio",
+  "version": "5.5.18",
+  "private": true,
+  "forkVersion": "0.5.6-local",
+  "displayName": "Xiaox Codex Skin Studio",
+  "upstream": {
+    "name": "HeiGe Codex Skin Studio",
+    "version": "5.5.18"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "npm@10.9.8",
+  "bin": {
+    "heige-codex-skin": "src/cli.mjs"
+  },
+  "scripts": {
+    "preview:fork": "node tools/preview-studio.mjs",
+    "updates": "node src/update-control-cli.mjs",
+    "build:exe": "node scripts/build-windows-exe.mjs",
+    "build:windows-runtime": "node scripts/build-windows-native-runtime.mjs",
+    "test:windows:hidden-controller": "powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File test/windows/run-tests.ps1 -Suite HiddenController",
+    "test:fork": "node --test test/cold-start-apply.test.mjs test/cli-startup.test.mjs test/windows-entrypoints.test.mjs test/windows-background.test.mjs test/background-handshake.test.mjs test/controller.test.mjs test/managed-updates.test.mjs test/update-policy.test.mjs test/update-operation-lock.test.mjs test/windows-operation-lock-release.test.mjs test/update-control-cli.test.mjs test/update-protection.test.mjs test/update-catalog.test.mjs test/update-artifacts.test.mjs test/update-download.test.mjs test/update-stage.test.mjs test/installed-app-version.test.mjs test/windows-manager-bridge.test.mjs test/windows-runtime.test.mjs test/windows-persistent-powershell.test.mjs test/windows-persistent-integration.test.mjs test/cdp-client.test.mjs test/windows-ipv6-cdp.test.mjs test/windows-runtime-backend.test.mjs test/windows-exe-verification.test.mjs test/windows-package-checks.test.mjs test/windows-skin-launcher.test.mjs test/windows-powershell-security-contract.test.mjs test/windows-studio-skins.test.mjs test/windows-studio-community.test.mjs test/windows-native-community-preview.test.mjs test/windows-image-preview.test.mjs test/windows-secure-fs.test.mjs test/windows-workbuddy-skins.test.mjs test/workbuddy-keeper-client.test.mjs test/process-identity.test.mjs test/target-classifier.test.mjs test/injector.test.mjs test/community-preview-cache.test.mjs test/community-themes.test.mjs test/community-zip.test.mjs test/studio-panel.test.mjs test/studio-control.test.mjs test/update-adapters.test.mjs test/loopback-elevation.test.mjs test/theme-guard.test.mjs test/theme-safety.test.mjs test/skin-css.test.mjs test/render-health.test.mjs test/skin-menu.dom.test.mjs test/skin-menu.test.mjs test/update-check.test.mjs test/theme-store.test.mjs test/control-server.test.mjs test/skill-package-runtime-manifest.test.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "sync": "node scripts/sync-derived.mjs",
+    "release:check": "npm test && node scripts/check-asset-provenance.mjs --release",
+    "doctor": "node src/cli.mjs doctor",
+    "status": "node src/cli.mjs status",
+    "list": "node src/cli.mjs list",
+    "apply": "node src/cli.mjs apply"
+  },
+  "devDependencies": {
+    "happy-dom": "21.0.4",
+    "yazl": "3.3.1"
+  }
+}

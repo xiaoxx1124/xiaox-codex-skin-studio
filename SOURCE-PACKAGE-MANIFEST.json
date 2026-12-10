@@ -1,0 +1,1674 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-19",
+  "upstreamVersion": "5.5.18",
+  "forkVersion": "0.1.0-local",
+  "sourceFiles": 334,
+  "exclusions": [
+    "node_modules",
+    ".git",
+    ".inspection",
+    ".staging",
+    ".worktrees",
+    ".superpowers",
+    "output",
+    ".DS_Store",
+    "dreamskin-api-sample.json",
+    "*.log"
+  ],
+  "missingUpstreamFiles": [
+    "test/windows/resolver.test.ps1"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 212,
+      "sha256": "c0895a0a2bb2aeb6f9bc39216cd320720f31d3b0cdcd48eff52688743455cd86"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "bytes": 2062,
+      "sha256": "5ceb0fd0f380edd31fbd9169b86f8aac700c6308254bc375be40fc609424e309"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 416,
+      "sha256": "4aa4a3db2fb65b7f76e637d04691805e84751f473e4e277416262b6969c14cd8"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "bytes": 659,
+      "sha256": "df1db0e4064e2ac01723fafe4634d9bf48150ec6bd2d6bf0165657b95f67cffb"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/theme_showcase.yml",
+      "bytes": 1220,
+      "sha256": "70d595c20b82f200555b492dd7c05eac2f6b39a0470823632070c4c76b7de213"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 615,
+      "sha256": "92bef78ff7362f6e3c6444564439c64a7fc93900f5836a5014de9608d161f60a"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 10099,
+      "sha256": "50ec2385345708d84fa34b60dffc2d9a9b78435632cbf8774e8a658e1583f636"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 166,
+      "sha256": "f7d282219cae3032bd6d619464f7046b404d9c26e5cccb3693e8d000b115c011"
+    },
+    {
+      "path": "ai.txt",
+      "bytes": 1450,
+      "sha256": "1d8c2e8f6f414c06466a1ee7c9b1cd527ac486ca55f128d699cac414352e9d82"
+    },
+    {
+      "path": "ASSET_PROVENANCE.md",
+      "bytes": 13060,
+      "sha256": "99347b5ebb8d0ad3b6893243a2e5b525af4186875fd22d4d5492a4d151f19460"
+    },
+    {
+      "path": "assets/launcher/AppIcon.icns",
+      "bytes": 3042472,
+      "sha256": "5946b2548071c7b06f2567e3081babd1f6dbe534ea69b172b69c68352f46afff"
+    },
+    {
+      "path": "assets/launcher/HeiGeSkinLauncher.bin",
+      "bytes": 459008,
+      "sha256": "7fff2d9ff4465477c098fdf84565be29a1142196197fe3d0f4495c658bf92371"
+    },
+    {
+      "path": "assets/launcher/LauncherLogo.png",
+      "bytes": 2393970,
+      "sha256": "c6effc75563af0bd01c8b88d024c5991b1d5b359fc3539aafa6e89c8425925ec"
+    },
+    {
+      "path": "assets/launcher/miku-launcher-icon.png",
+      "bytes": 1738516,
+      "sha256": "8c9deb86a4ae8de22c1d6a57e6c3842ee6c83005c8ff722cdaf859028c559daf"
+    },
+    {
+      "path": "assets/miku-character.png",
+      "bytes": 454442,
+      "sha256": "4b203f967ed49db1c9a140d6637664700fcc5a2c948eb0d9a81645039272ca77"
+    },
+    {
+      "path": "assets/miku-crops.json",
+      "bytes": 2093,
+      "sha256": "8b2de761b7aa78b7fd41cffc6bc287044bcc2b6d532886deabd6b6fa4d100960"
+    },
+    {
+      "path": "assets/miku-full-canvas.png",
+      "bytes": 461827,
+      "sha256": "e96290213fdd1fd374d3a360b63efca8b5078fb9489001b07f95e633a503b6bd"
+    },
+    {
+      "path": "assets/miku-hero.png",
+      "bytes": 513231,
+      "sha256": "ee1bf7a95b69441d7116df5ba308a2fa0a3b94966c1c9539add4756ed2f02405"
+    },
+    {
+      "path": "assets/miku-polaroid.png",
+      "bytes": 94382,
+      "sha256": "d30fb69fcd0db2c02b26d6927125caf2f89a178945199ddd9ea86f9853ecd042"
+    },
+    {
+      "path": "assets/miku-portrait-reference.png",
+      "bytes": 19825379,
+      "sha256": "a1e8e01ae1617d21de5e903a2de8591489bd28018d5f19b57626c251d262527c"
+    },
+    {
+      "path": "assets/miku-reference.png",
+      "bytes": 11702349,
+      "sha256": "ffb05df56a95748266d6e52a1bbc70a073d706e0ec2930e60735f078241316e3"
+    },
+    {
+      "path": "assets/miku-sidebar-wash.png",
+      "bytes": 39421,
+      "sha256": "166774fc48661fb2de114623db325cb7649035282a27e963672bb7b49fc7b2e2"
+    },
+    {
+      "path": "assets/previews/genshin-impact-codex-ui-1.webp",
+      "bytes": 99988,
+      "sha256": "71c4e20dc1ce39b94a8299af26e93d81f7c8ddc7bac81ee707d4aae2f67b6c62"
+    },
+    {
+      "path": "assets/previews/genshin-impact-codex-ui-2.webp",
+      "bytes": 98170,
+      "sha256": "9f3bd0c656a32705cb5698a7cc4fc8d7746c039bcbd992f43d849b763ccf1cb7"
+    },
+    {
+      "path": "assets/previews/love-and-deepspace-codex-ui-1.webp",
+      "bytes": 79468,
+      "sha256": "d1c15dc29f39d12963b13bc06db7672449075f3027cc1b1beb193ed180ffb7c5"
+    },
+    {
+      "path": "assets/previews/love-and-deepspace-codex-ui-2.webp",
+      "bytes": 80768,
+      "sha256": "d3c98a5b7fdf7397430b17e87a5f7d8c9c34c0fccaa8bd98d7978e98c496c8fc"
+    },
+    {
+      "path": "assets/previews/miku-studio.webp",
+      "bytes": 104112,
+      "sha256": "c3cba8c9addc4f94a2f28211830b367a3fe204b8fe239a8f9bf0dee935f9160e"
+    },
+    {
+      "path": "assets/previews/naruto-codex-ui-1.webp",
+      "bytes": 117168,
+      "sha256": "eb37d1bf4952493ae6a3d8250d9cdf3b85501bcde7118782cbd4fef8c5f68092"
+    },
+    {
+      "path": "assets/previews/naruto-codex-ui-2.webp",
+      "bytes": 82404,
+      "sha256": "cf2b6b44d13738a3f15607fa9b3f9ba355e24ea6ee6c686e618a6eaeccf9bc74"
+    },
+    {
+      "path": "assets/previews/wuthering-waves-codex-ui-1.webp",
+      "bytes": 83266,
+      "sha256": "afaac74f0d5fb1bd7f278bf818e340bc376bef534ce7563d01be12635bce18b1"
+    },
+    {
+      "path": "assets/previews/wuthering-waves-codex-ui-2.webp",
+      "bytes": 79504,
+      "sha256": "dfdf251c903ad8696a27a8363282de263b8c93b8767248071fa6afa048c3746b"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 40463,
+      "sha256": "29676b7aa1998b5c5351cf663ba09c3b97c0d0ddcb095c132fd68dff87c8d98e"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 3833,
+      "sha256": "ea59f61f86e6a867a7714dfdb08f6bcd433bf26c0218efe59c94edeed8e757e1"
+    },
+    {
+      "path": "custom-pet/install.command",
+      "bytes": 361,
+      "sha256": "8a7e1014835557520eea7e9be2ed5dd39a6b2ab54411b8f5b8eb0be6a37be718"
+    },
+    {
+      "path": "custom-pet/miku-future/pet.json",
+      "bytes": 208,
+      "sha256": "c64e43cbe8abc39b9984547b552b27891c5944e81766dc87d8505e01c5137042"
+    },
+    {
+      "path": "custom-pet/miku-future/spritesheet.webp",
+      "bytes": 2141888,
+      "sha256": "3452954a055640cc6b116f4d4c99c0dbf8928674899900ccb238bc2601ba41ec"
+    },
+    {
+      "path": "custom-pet/README.md",
+      "bytes": 356,
+      "sha256": "df63391074b8a51ccefde2d9682fd98ac53b94adad555b686e7c0793daf9425e"
+    },
+    {
+      "path": "dependency-audit.json",
+      "bytes": 382,
+      "sha256": "216d879b3231b1609e41f727091360a235207d22e146b85ec1abb14708ae64dd"
+    },
+    {
+      "path": "docs/compat-canary.md",
+      "bytes": 4397,
+      "sha256": "1818ef05f316dfb3265a737071bd665455b98b08d161179d6442a107bbb23b35"
+    },
+    {
+      "path": "docs/manual.md",
+      "bytes": 24430,
+      "sha256": "507886d5a60854c7ead0c8e342a81e81e391d82b8383b1348c35d860085b79cf"
+    },
+    {
+      "path": "docs/promo-copy.md",
+      "bytes": 2294,
+      "sha256": "fa9bf4247f5648c73dd63fd54aa39b448c7c39962d2413fc1ddd4ad1d197369d"
+    },
+    {
+      "path": "docs/release/2026-07-16-audit-hardening-disposition.md",
+      "bytes": 9533,
+      "sha256": "ea30d677ff15a02006b55e08261f7b090b40b77fbc2a1e9a32a586056b8ccaf1"
+    },
+    {
+      "path": "docs/release/2026-07-16-macos-verification.md",
+      "bytes": 5367,
+      "sha256": "a2f0f1d1693ff13f8ae3bc4ae323c4aba6568798896fe5183461b5edcf0a8746"
+    },
+    {
+      "path": "docs/release/2026-07-18-v5.4.0-verification.md",
+      "bytes": 4647,
+      "sha256": "bf29d405221c1252fbd5a7f901050f99ca4b09a35d2e921ca2e5282808a1b857"
+    },
+    {
+      "path": "docs/release/2026-08-02-v5.4.12-verification.md",
+      "bytes": 1679,
+      "sha256": "604c8cb8a390112ab1054ddf5892e356a8565ec0e3a2f4679fc0a9dbf0382e9e"
+    },
+    {
+      "path": "docs/release/2026-08-20-v5.5.5-verification.md",
+      "bytes": 3233,
+      "sha256": "d312044712fb0f4584c55de6f52eacf420cabd7a755bef235167bc9227684180"
+    },
+    {
+      "path": "docs/release/2026-08-20-v5.5.6-verification.md",
+      "bytes": 2759,
+      "sha256": "0f802dd311ad04125fe3c1e6b83ae17489323ba43cc68e48f496aef9f1577549"
+    },
+    {
+      "path": "docs/release/2026-08-21-v5.5.10-verification.md",
+      "bytes": 2882,
+      "sha256": "95bc315de2f1bd6c0aa1dcf71a4261d7ca93a5735a9f81d437980f2a4d5f5627"
+    },
+    {
+      "path": "docs/release/2026-08-21-v5.5.11-verification.md",
+      "bytes": 2631,
+      "sha256": "a079a57991dd07ff88aa9681944f063fe3474ff08f93a2c38a3e23b3f4aaeb87"
+    },
+    {
+      "path": "docs/release/2026-08-21-v5.5.12-verification.md",
+      "bytes": 1604,
+      "sha256": "19aecdd07ec13ed39fec52fabff0e5a87d91205a18066ead2288b229001c2c5f"
+    },
+    {
+      "path": "docs/release/2026-08-21-v5.5.13-verification.md",
+      "bytes": 2318,
+      "sha256": "a783ba6658fa0c0091e11db8f6c6aefab72356865523d9ab872315887f7554f4"
+    },
+    {
+      "path": "docs/release/2026-08-21-v5.5.7-verification.md",
+      "bytes": 1922,
+      "sha256": "c517325cc99ff837ccf6d9cc682ecc7e0166a4dcf1311d89b6f579e872cf9004"
+    },
+    {
+      "path": "docs/release/2026-08-21-v5.5.8-verification.md",
+      "bytes": 1815,
+      "sha256": "784b10611faea146efc4a27e727e6f84b0b741a9e57d0e0e6a6f67974631a5eb"
+    },
+    {
+      "path": "docs/release/2026-08-21-v5.5.9-verification.md",
+      "bytes": 3605,
+      "sha256": "cc3b2ad4a7a9f14acae98d698498b47ae92eb950d043833454f66b7fe07cd7ff"
+    },
+    {
+      "path": "docs/release/2026-08-23-v5.5.15-verification.md",
+      "bytes": 3915,
+      "sha256": "a04889d77b59101415fb6df714ebefe23cd54e1061cfdeecba9b2dd49f8ca17f"
+    },
+    {
+      "path": "docs/release/2026-09-04-v5.5.16-verification.md",
+      "bytes": 3042,
+      "sha256": "6c791d65b67400a6a66f83f6c88f12dc9aed77deafc1d1c3f7abefb95bf30129"
+    },
+    {
+      "path": "docs/release/2026-09-22-v5.5.18-verification.md",
+      "bytes": 2549,
+      "sha256": "5d0ddcd9b2841173dde9aa6af3f7917079f370810c45a92ae8adeca8db762f39"
+    },
+    {
+      "path": "docs/release/README.md",
+      "bytes": 2108,
+      "sha256": "5cd9bd5c49a080eb5670dcd01d803a3cd3f555e2966096f43a7b126f543cbe22"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-16-audit-hardening-01-runtime-state.md",
+      "bytes": 18307,
+      "sha256": "ecce9e1c4835d62c93e79d79b641604def003d968e36a592f0e5be90ccbc0428"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-16-audit-hardening-02-controller-menu.md",
+      "bytes": 39385,
+      "sha256": "79a85578e8415d4c817601e090bb8b8a00957279517a227fe0bcd712471744eb"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-16-audit-hardening-03-injection-resources.md",
+      "bytes": 24181,
+      "sha256": "585064c7c44f7ea6c4b9db9369e0a8a2adec97ce91eb55f5c9eef3c8285e348f"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-16-audit-hardening-04-windows-parity.md",
+      "bytes": 22528,
+      "sha256": "92b44731dbe30aa581d816c7e5e2880fd4371e0df506faf0703e14e07f062650"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-16-audit-hardening-05-package-ci-release.md",
+      "bytes": 40066,
+      "sha256": "8a4e70980a8d923110d6072e92aa8abeaaa9390d0f7bf9e5b606f8b91bd7f224"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-16-heige-codex-skin-studio.md",
+      "bytes": 56716,
+      "sha256": "39742d1d3f855656d93e2965bb1bc80813b0d9da2e9415bc16f8895253fa1aac"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-17-controller-performance.md",
+      "bytes": 6312,
+      "sha256": "8bb3a13e464d4b5c40d6d264875e75959205392baa4c8a00be8363e7a55a737c"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-17-glass-surfaces.md",
+      "bytes": 3339,
+      "sha256": "12026bdde04b132c4d8ac5d4696be424d7a1bc0c8b28d6776327cc139df4c347"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-17-macos-install-reliability.md",
+      "bytes": 7309,
+      "sha256": "268dc7356e6de569b6f930fd53f29647a86565020067f5514f769a88bd1fb527"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-17-theme-center.md",
+      "bytes": 36141,
+      "sha256": "be6042a0143cfea7c41ff7a5662769eceb801eeef1d1b5370617756cfcb88d69"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-18-all-theme-native-surface-compatibility.md",
+      "bytes": 1558,
+      "sha256": "8248b37de28600f1d92499768a7c0366d09b345f247182d188d41c0d796ea829"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-18-goku-presets.md",
+      "bytes": 8261,
+      "sha256": "f1899d3046df3a4a6ea71879507f4bfae3744db503c68d0eda8467fe4722f039"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-18-readability-enhancement.md",
+      "bytes": 8770,
+      "sha256": "8d49a6246fae0ab3796792bc761c2ce0412ab3e38168a968b4a9f88ad4430b60"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-18-readability-reliability.md",
+      "bytes": 6206,
+      "sha256": "8c7e662b60032fa2473a709f78d54011c2ec9a618e44a0f9a1ceb0582f12f0a2"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-18-theme-center-update-check.md",
+      "bytes": 22073,
+      "sha256": "3d5e8760bac30e98a59e8c3c25f65fc255864f0c579ca88512534630b7ca6f28"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-18-theme-switch-lock-contention.md",
+      "bytes": 5572,
+      "sha256": "589720d59c8fed402e38d2f001319dbbfb74cf8f32731b15e8bc3e3d979c0be8"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-18-titlebar-drag-region-fix.md",
+      "bytes": 5302,
+      "sha256": "74c4dc67cfe45f2fa3fcf34c7562ee8cb0f24adbdb3ac4be36b5ed467469b4cc"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-19-macos-launcher-v3-implementation.md",
+      "bytes": 24953,
+      "sha256": "3a77bd891cae4d9c9823fde727b1db821d69f0cc35a668d5aab4e988f1b3bed6"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-20-dual-product-macos-launcher.md",
+      "bytes": 10182,
+      "sha256": "ffd2a7580e4bc7c085eca66508d063ff1d7bb83eb5c24830a509f482ca8181ed"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-21-macos-launcher-controls-repair.md",
+      "bytes": 632,
+      "sha256": "86cfba8118a76cb3f35eb37026fc20039615cc1894cb323697551171a3dff585"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-21-macos-launcher-visual-refresh.md",
+      "bytes": 6158,
+      "sha256": "cd38f5f41370a7f0a6cbc7a458b728e95623766107a9890bd0ca68bb5c841273"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-16-audit-hardening-and-persistence-design.md",
+      "bytes": 23923,
+      "sha256": "2448f693ffbe5deda232ac2dc0b033fb4689f12bbdbe16d4cf3128755b8f38b6"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-16-heige-codex-skin-studio-design.md",
+      "bytes": 12774,
+      "sha256": "fc6d7bba68ed441f04633ecc1ffcacd86a6909a8fa99ff583bbc714fb6cd2228"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-16-option-1-menu-only-persistence-addendum.md",
+      "bytes": 4240,
+      "sha256": "c0d2c02e198002d289cd663dd2d4b6dcd9f0d96934bdaa87d68e6c9775b763f4"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-17-skin-switch-latency-design.md",
+      "bytes": 11928,
+      "sha256": "230445965084385699f5f5605907751658b8224a4f5a7e36d94e64361e1c8087"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-17-theme-center-design.md",
+      "bytes": 9991,
+      "sha256": "ae7c8036f41042f4f96bee740b63bfc8b63e4078404bb7ae93a2bc55daf4c4ed"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-18-all-theme-native-surface-compatibility-design.md",
+      "bytes": 2224,
+      "sha256": "8ead37dfad901c8be74a1a66285ea5717001e4f43e71dd170b249715877ae231"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-18-goku-presets-design.md",
+      "bytes": 4134,
+      "sha256": "3b7d6926b8376b3d49f670edd13a9dd0c3c5240b2f2fe019230d8a6e523bf652"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-18-readability-enhancement-design.md",
+      "bytes": 4691,
+      "sha256": "c6d5a5b1c698a4e21b79e7f6ffb7de2cc8b7e55d463a5da85c958416841f28fc"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-18-readability-reliability-design.md",
+      "bytes": 4247,
+      "sha256": "d97d02f63364d56799a97aa9d7209a629eefb6b27a45026fe686047d85ed623b"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-18-theme-center-update-check-design.md",
+      "bytes": 6062,
+      "sha256": "c95023f439e0eff9bc22e19a92e1605789bc5665b2c7933f98d3bd779b949bbd"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-18-theme-switch-lock-contention-design.md",
+      "bytes": 2981,
+      "sha256": "81b0ba6fe3a07261e5003c5504c6d3e7fdc09d08db06ab94c5ab76c402e1efaa"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-18-titlebar-drag-region-fix-design.md",
+      "bytes": 1987,
+      "sha256": "a5e50750d2baa7c203948201409244879804d2b91be53a206c840323b3dc43d7"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-19-macos-launcher-v3-design.md",
+      "bytes": 21818,
+      "sha256": "1dfe038f7caf7de73a3bc4b1d6f9dc159e3f75d74fed7040bcbe945ce6f08e6e"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-20-dual-product-macos-launcher-design.md",
+      "bytes": 5335,
+      "sha256": "27d477b61a2db62c2374b8d541861be364c449a50776a61de5ca94ab9ab87c31"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-21-macos-launcher-controls-repair-design.md",
+      "bytes": 1888,
+      "sha256": "8e85bf0e2923561695f5a43e5bc5dcabc4e8c8145aa66361b8dd286fa118e338"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-21-macos-launcher-visual-refresh-design.md",
+      "bytes": 3301,
+      "sha256": "6218abeb5104bb5caec027e042bf67aba2491b172b2d1445a42cf66a92d26566"
+    },
+    {
+      "path": "docs/theme-prompts.md",
+      "bytes": 6042,
+      "sha256": "3cf393a3c55879e03b8cd284bb372330bea91ff61de82fae11936aed44e46705"
+    },
+    {
+      "path": "docs/windows-compat.md",
+      "bytes": 6665,
+      "sha256": "994217c0675fe19f358bcc85b21f9468797c0467ff2485c249aef212e648b3ee"
+    },
+    {
+      "path": "FORK-README.md",
+      "bytes": 5831,
+      "sha256": "4d1e812ff283047d1a2a33091a8704effe48527617761b86c636df2e2e79c7c7"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 4705,
+      "sha256": "adab0e417a4f71e4d622f9344df91c21367147898b17358e1860cd756932cd0f"
+    },
+    {
+      "path": "handoff/library-preview.jpg",
+      "bytes": 80124,
+      "sha256": "0b8e2a925cb44ae313deaebef0ecb2fdc70c69d45ebd9ec0d75929b7fa72676f"
+    },
+    {
+      "path": "handoff/PLAN-V2.md",
+      "bytes": 20261,
+      "sha256": "20a3ef009a738b6ba4e6db9366a59ccb0b36b023276401d3b0603cb38449af23"
+    },
+    {
+      "path": "handoff/TEST-RESULTS.json",
+      "bytes": 1584,
+      "sha256": "5f0f173fbd74f5254db1fb1c47e44ff2fcb437bd235280925574392620aa70a7"
+    },
+    {
+      "path": "handoff/updates-preview.jpg",
+      "bytes": 84794,
+      "sha256": "8b1a6f11d1ad436ebdc4349f991b1dbfe224bd4a078c1621b69b0c75d596e517"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "994a814b6e01a482e90658d96811c931a4b13e933967989b993130a20008033e"
+    },
+    {
+      "path": "llms-full.txt",
+      "bytes": 22130,
+      "sha256": "8003fc3487218a84621e1815cd9c87b006ba2e11b4c3ef0d95eeb45126b9d16a"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 4425,
+      "sha256": "c9d88700948d224143010c567611cd940d00e62b5ba9a94f352cba10c1c184aa"
+    },
+    {
+      "path": "native/macos-launcher/main.swift",
+      "bytes": 42912,
+      "sha256": "43933e33dc5423891e19fdd0892fd8a88fc06686fdf6a936e7def09736864c9b"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1619,
+      "sha256": "dcf157672fa30a8b005edff764235110a7dc0f5a555852fe665f66ef6a9fc2ed"
+    },
+    {
+      "path": "output/README-FORK.txt",
+      "bytes": 138,
+      "sha256": "9cfb0dec7c1909cb0377655ea43c732db656a8931e9bf188b1253e34fa57bc11"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 5043,
+      "sha256": "4bf11f85923687298aa2864814e2b2b73c6961113c80f6330c0fac6debe549de"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1172,
+      "sha256": "b7c163eefd06f2b09a2c4c9c40fde0b6d975cc7a396f890c650622a097c7141f"
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 9182,
+      "sha256": "c6f63dd2f61e57525c633c637c9cbd496c348543ca4fdef232df7a530e0be89c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 17679,
+      "sha256": "e74c65a9f6fb9f76c251cb57791fd26473132d695af37faeaeece20207c26556"
+    },
+    {
+      "path": "scripts/apply.command",
+      "bytes": 507,
+      "sha256": "10d740bd4dd2f0f721d2e26eb8267847d687e3e282c601f809522ec9e835ece7"
+    },
+    {
+      "path": "scripts/build-macos-launcher.command",
+      "bytes": 1250,
+      "sha256": "53c52b12c74867a1c330a6aa3099a3c29236917e38034dff9f04347dd27d288f"
+    },
+    {
+      "path": "scripts/check-asset-provenance.mjs",
+      "bytes": 2912,
+      "sha256": "cadd0c0223c4d7cb8da520e8ac7b8215fe6f00a45d05ecefba5c936f33d1680e"
+    },
+    {
+      "path": "scripts/close-skin.command",
+      "bytes": 501,
+      "sha256": "f38d42bcaf194d98536b8540a3f985da79c758890c944dd04c628fa213b61e40"
+    },
+    {
+      "path": "scripts/compat-canary.command",
+      "bytes": 198,
+      "sha256": "c02ae17f2f70e77f520f9b9fc7145b9051cb987d30c791e482a3b0d9c83ea35d"
+    },
+    {
+      "path": "scripts/customize.command",
+      "bytes": 100,
+      "sha256": "1f3d165736d5446c239bf5c5ccd5f619bc3a9083246ef25353d59372bd1d6dd3"
+    },
+    {
+      "path": "scripts/disable-persist.command",
+      "bytes": 303,
+      "sha256": "fdc43712b3d90cfc67ace7f8d9e0720373f1456a9f9a4000fb24763bb4340663"
+    },
+    {
+      "path": "scripts/enable-persist.command",
+      "bytes": 242,
+      "sha256": "ab703eb0db19bb030aee93359962c0305da345d58c570332f7e480ac1336c2be"
+    },
+    {
+      "path": "scripts/enable-skin.command",
+      "bytes": 174,
+      "sha256": "e348272c1836487def5c7c29329cd30c9cbbf6edd1158388f573341310c52447"
+    },
+    {
+      "path": "scripts/install-pet.command",
+      "bytes": 361,
+      "sha256": "8a7e1014835557520eea7e9be2ed5dd39a6b2ab54411b8f5b8eb0be6a37be718"
+    },
+    {
+      "path": "scripts/install.command",
+      "bytes": 3811,
+      "sha256": "6ce87175c0d2233e827d4ee49ad0aaf19ea7c39efe47d4dc9681c00981f0ac9d"
+    },
+    {
+      "path": "scripts/launch-skin.command",
+      "bytes": 1211,
+      "sha256": "bf6161bf38350a7da5c1da30ff741c1d46ee1f40a8d26f8bf9c8c05a0e04d5ff"
+    },
+    {
+      "path": "scripts/launcher-state.command",
+      "bytes": 343,
+      "sha256": "89e406dc2ae215243b2f8a5261549f6e93b25f43c6ff9e1156fb5bc0130243bb"
+    },
+    {
+      "path": "scripts/lib/launch-codex.zsh",
+      "bytes": 152,
+      "sha256": "b56e03428535eeeabc0d4832205efd6c4aa1fa1d02434b3c90fe5f418c9bd771"
+    },
+    {
+      "path": "scripts/lib/run-cli.zsh",
+      "bytes": 4340,
+      "sha256": "b263584fd72f0ceaf2df0b29d59fbb10d4b0bbda146734af1b18007fc4e73a5f"
+    },
+    {
+      "path": "scripts/package-skill.command",
+      "bytes": 400,
+      "sha256": "540c4ca0f3a9c51e0af90a7ddc6fd80b5fe70d1753fc5d5fd4ce0a27cc630e62"
+    },
+    {
+      "path": "scripts/package-skill.mjs",
+      "bytes": 25525,
+      "sha256": "fcfda3bc3f30ce2945dd6260eeb2348f02f547a9143fd3995be083716fce44e1"
+    },
+    {
+      "path": "scripts/pause.command",
+      "bytes": 144,
+      "sha256": "aee146fc7652d58b6aeff6d3f37cc8d4e44102cd1dbee69f6618437c96864bae"
+    },
+    {
+      "path": "scripts/repair-skin.command",
+      "bytes": 502,
+      "sha256": "1ac921d1090038ed4293d69fee3a2cd4139bbabed25aaa6572a75aab599db88e"
+    },
+    {
+      "path": "scripts/restore.command",
+      "bytes": 146,
+      "sha256": "be456f336ebc060bbb26528354ebf8036f8ce81b524022597110f52b6b20a798"
+    },
+    {
+      "path": "scripts/resume.command",
+      "bytes": 145,
+      "sha256": "4c08d899c564cd91b66e41ab8fefe1cfdf64fe57d3f7a3ed6360aae7f97b3416"
+    },
+    {
+      "path": "scripts/skill-package-manifest.json",
+      "bytes": 9594,
+      "sha256": "35d98832caf454b997c779656cc17f92dd254b6bad7efe1fddf24c959c377431"
+    },
+    {
+      "path": "scripts/sync-derived.mjs",
+      "bytes": 3999,
+      "sha256": "8c5845f947ee249495a86dc72819c7908abb3b4a45109a2ba581915e8d53caa8"
+    },
+    {
+      "path": "scripts/sync-llms.mjs",
+      "bytes": 2523,
+      "sha256": "adf0597029cd767079013f362f12ee9b7ad0f6688679be4d4eaa5159588d5a72"
+    },
+    {
+      "path": "scripts/update-release-hash.mjs",
+      "bytes": 5070,
+      "sha256": "5edc26c4eb1ddcc172d66db2ee6188d01a73bb86a7f532a593cbdf2cb9886616"
+    },
+    {
+      "path": "scripts/windows/apply.bat",
+      "bytes": 420,
+      "sha256": "de9442c3f544c956c277adf538cb203c4e8fd3eb2beab20052cbf65478b6e350"
+    },
+    {
+      "path": "scripts/windows/apply.ps1",
+      "bytes": 1605,
+      "sha256": "41d1d184e34f148beaccbcda502bcf0be9c754f2846ed5e18c4c5044c28d724d"
+    },
+    {
+      "path": "scripts/windows/close-codex.bat",
+      "bytes": 462,
+      "sha256": "b3dd158bfe332448809aeae38fb1933a3c5c3bf40218aac806899d19b6018c1b"
+    },
+    {
+      "path": "scripts/windows/close-codex.ps1",
+      "bytes": 886,
+      "sha256": "63fdc3a311ca34f65f8482d6f60f2ccba26eb29728e66645f75c576175e8c9d1"
+    },
+    {
+      "path": "scripts/windows/compat-canary.ps1",
+      "bytes": 1020,
+      "sha256": "82d4bb0e921f4ed40c469dc73c4f075aa39a7b8d04d887a13c2fe26354b55565"
+    },
+    {
+      "path": "scripts/windows/controller.ps1",
+      "bytes": 6516,
+      "sha256": "032f3a9b964dba97e2df15971a56db66ec68fa6d79e474e7d96820585519e70a"
+    },
+    {
+      "path": "scripts/windows/customize.bat",
+      "bytes": 424,
+      "sha256": "77b3f52b0e13298c0de4471852cb11f0a055f7d802aa06bb09624768751d7ade"
+    },
+    {
+      "path": "scripts/windows/customize.ps1",
+      "bytes": 1786,
+      "sha256": "8046a196b08ba102fc66a039bf361112703449a8d80fb473b97bea6673bb4750"
+    },
+    {
+      "path": "scripts/windows/enable-loopback.bat",
+      "bytes": 480,
+      "sha256": "bf0dec5526e4b88976532ae6ec50448a855df59d625be320f7c738d5e038c445"
+    },
+    {
+      "path": "scripts/windows/enable-loopback.ps1",
+      "bytes": 2066,
+      "sha256": "822071e0348615dad681f62978a841599d86a12f536b4751c21478d8af779591"
+    },
+    {
+      "path": "scripts/windows/enable-skin.bat",
+      "bytes": 426,
+      "sha256": "2c40f64bce37ba3c2721360d1b9c606999a5c6d41ba5e9edb3da05f5572ea9b2"
+    },
+    {
+      "path": "scripts/windows/enable-skin.ps1",
+      "bytes": 1065,
+      "sha256": "d7c87939db0ba29275eeaa9fe797c87f439f633e638cd230a1c855e746a194c7"
+    },
+    {
+      "path": "scripts/windows/install.bat",
+      "bytes": 422,
+      "sha256": "3a003f825f65cb7d7d89c31c322f5acbbbdba3b7171db8db1ad88e0de4f41bbd"
+    },
+    {
+      "path": "scripts/windows/install.ps1",
+      "bytes": 29834,
+      "sha256": "d4d2f1dbff61a167a530e4bdaf48bf1018040b596abd6f601ea1cd90a431384b"
+    },
+    {
+      "path": "scripts/windows/lib/bat-exit.ps1",
+      "bytes": 2047,
+      "sha256": "65b0667170d036064a7b12d88164e8dd54ee71ad8d9710531b8cb2623efad9b4"
+    },
+    {
+      "path": "scripts/windows/lib/common.ps1",
+      "bytes": 89179,
+      "sha256": "fcade0270178cb3eb3db415f04d390b835b73f3346d23b7447786925813bc894"
+    },
+    {
+      "path": "scripts/windows/lib/entrypoints.ps1",
+      "bytes": 66314,
+      "sha256": "6a7ee00fe9774fd1f7d7fa3c0fe69986b53433ce4307bdc39f2052007d330543"
+    },
+    {
+      "path": "scripts/windows/lib/restart-into-cdp.ps1",
+      "bytes": 885,
+      "sha256": "675c725ab6fd3bc976608c1dd2bf853af710758918ac7361a29ed2e34aa5b2ae"
+    },
+    {
+      "path": "scripts/windows/lib/scheduled-task.ps1",
+      "bytes": 37605,
+      "sha256": "4a3b114386420e7d41fd2e769895eb71018923ccc813da2f3ecce7c4899c4c9d"
+    },
+    {
+      "path": "scripts/windows/lib/start-menu.ps1",
+      "bytes": 53338,
+      "sha256": "e75424157258db5057bd4090c451a867a30e86a6e6b981ace396e79dbaf00a41"
+    },
+    {
+      "path": "scripts/windows/pause.bat",
+      "bytes": 420,
+      "sha256": "ad4c306b3b5eddb39bbf3bf9f7e05993206459dfb45bbb714c8b127c30ff8289"
+    },
+    {
+      "path": "scripts/windows/pause.ps1",
+      "bytes": 726,
+      "sha256": "23624c29cc6d0e8c99975810cf18853dd1facd45f8e562aba48512b3308e7635"
+    },
+    {
+      "path": "scripts/windows/restore.bat",
+      "bytes": 422,
+      "sha256": "8e828f5689ba4e4df3f4f3191750ed010ad998899802f69f8363b7369a64ee26"
+    },
+    {
+      "path": "scripts/windows/restore.ps1",
+      "bytes": 955,
+      "sha256": "8468c7c45b6bbc70ed80b8a94814285641469ed071728ae256c1affc14b85275"
+    },
+    {
+      "path": "scripts/windows/resume.bat",
+      "bytes": 421,
+      "sha256": "3acad8dfc88bb2f35cc267808759c3f6acc3b3da4778b122dd730cd09997fee8"
+    },
+    {
+      "path": "scripts/windows/resume.ps1",
+      "bytes": 593,
+      "sha256": "7897d28cc179c7e9cdeaf9db4a0d2053ab3c20b40efcb260d60b393be4372b87"
+    },
+    {
+      "path": "scripts/windows/start-session-controller.ps1",
+      "bytes": 730,
+      "sha256": "a9b8dc62f12d958ce4c1961f49c84498d2391c913365287a8f73897037e545ad"
+    },
+    {
+      "path": "scripts/windows/uninstall.bat",
+      "bytes": 464,
+      "sha256": "72fe2f765c673c7efc07c73bfd2aaa94a0f248ddd50228cb5646bda127a065b6"
+    },
+    {
+      "path": "scripts/windows/uninstall.ps1",
+      "bytes": 1718,
+      "sha256": "92c2189f1145a6887faa055165f2e549c357583076c93edf929330436b93620a"
+    },
+    {
+      "path": "scripts/workbuddy-apply.command",
+      "bytes": 589,
+      "sha256": "bb298767e92e8f83d6a8052da0639fd62ea8d658ea36310fcb84f4f33b14fb56"
+    },
+    {
+      "path": "scripts/workbuddy-enable-skin.command",
+      "bytes": 194,
+      "sha256": "dde0a1ad188124fa34967e59672b17157edf31fc8d21acc768a6190531182065"
+    },
+    {
+      "path": "scripts/workbuddy-restore.command",
+      "bytes": 202,
+      "sha256": "81f9a46413d5664e05b406a36d777554141d6fa5b4656e457ab0d9d022b52388"
+    },
+    {
+      "path": "SECURITY-AUDIT-FORK.md",
+      "bytes": 10243,
+      "sha256": "0173dcd437313c1133b35f8d6c0bf6bd286252d331b8f261de06169e61849638"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 2815,
+      "sha256": "1c4d98d6aa3a120d1894dfb6dd19807a501648811776b734308b0d696c22fcd9"
+    },
+    {
+      "path": "skill/heige-codex-skin-studio/README.md",
+      "bytes": 5432,
+      "sha256": "ca32cb26a8ca6e54d221472aefd44e130cabc543153b52ee530068c470b04d0b"
+    },
+    {
+      "path": "skill/heige-codex-skin-studio/scripts/install.bat",
+      "bytes": 173,
+      "sha256": "4ec750f22da6df50d821c50ce9f969d8f72db05a926e7e6187f43877765e1b33"
+    },
+    {
+      "path": "skill/heige-codex-skin-studio/scripts/install.command",
+      "bytes": 3426,
+      "sha256": "ef7dc49f77a03a71ace9875ddc86e4ba5ad1ff2d7a682405c4d237fd8cbaab3a"
+    },
+    {
+      "path": "skill/heige-codex-skin-studio/scripts/install.ps1",
+      "bytes": 750,
+      "sha256": "5dbd275e6f56c2ecf7cd3b49447552e50ae45614612862be6b29371527f15938"
+    },
+    {
+      "path": "skill/heige-codex-skin-studio/SKILL.md",
+      "bytes": 10323,
+      "sha256": "c32867d339ef24bc688e9075f56a7e8d5144d5d05222cb27fac0ea6c63b3fda5"
+    },
+    {
+      "path": "SOURCE-BASELINE.json",
+      "bytes": 8838,
+      "sha256": "b324cfd9978802a1ee58c8674479e250b2c3f9dc1dbf00de728bc6fcc1abbcef"
+    },
+    {
+      "path": "src/background-handshake.mjs",
+      "bytes": 29399,
+      "sha256": "db5ce4596b07c9852c382e68094780fde0fe573b0ed8fbfff316a32f3fa256eb"
+    },
+    {
+      "path": "src/bounded-fetch.mjs",
+      "bytes": 1782,
+      "sha256": "68b6652f6caa15cb72a17103e9cc7bbe5c6fad84a285b79a35a4230b9cab490f"
+    },
+    {
+      "path": "src/cdp-client.mjs",
+      "bytes": 17787,
+      "sha256": "63b8187113bd0ed220f0b39b6d60a5234c72c52fd2069c525fcdd2a68225e8c5"
+    },
+    {
+      "path": "src/cli.mjs",
+      "bytes": 118529,
+      "sha256": "27e7fc21052a3025a0c34831ae574e83a608bfb1e3924eb83f8bdeb5c647073a"
+    },
+    {
+      "path": "src/codex-app.mjs",
+      "bytes": 12671,
+      "sha256": "2adea4be46365803c14b7e4a1f8e9747b8ccdf4ac924e86c26c0c3c019e1e1fe"
+    },
+    {
+      "path": "src/community-themes.mjs",
+      "bytes": 6162,
+      "sha256": "67113da1dd4b24456e9535bf7cd7f6a0800779fd2d3b9b6d6ef10e76d8daed8c"
+    },
+    {
+      "path": "src/community-zip.mjs",
+      "bytes": 7131,
+      "sha256": "c3c55a31a8530f6aa2ba1857fdeb6a2e5295beda05b17301c8ad28241bad168c"
+    },
+    {
+      "path": "src/compat-anchors.mjs",
+      "bytes": 1649,
+      "sha256": "b56b0af3081899c92b5eb918cff1b207ae43edb80073980a358ee74766db6a2f"
+    },
+    {
+      "path": "src/compat.mjs",
+      "bytes": 4325,
+      "sha256": "418e8ecf30860c3c170d7f17dae168e69db6dfdd1b7553ae538fed80b1281789"
+    },
+    {
+      "path": "src/constants.mjs",
+      "bytes": 1863,
+      "sha256": "2b07c9b7800f124a96b202e4026e2b8b8078f08438d23aec02eae2b3a70cf368"
+    },
+    {
+      "path": "src/control-server.mjs",
+      "bytes": 45252,
+      "sha256": "b572d5d2f1c9b07099401513ed1e7b414aa06a8f7c11489ae17980d5a070f97a"
+    },
+    {
+      "path": "src/controller.mjs",
+      "bytes": 69443,
+      "sha256": "cf577a2ad862085009784144c5fdc951c0a23ca2d0cce2f252621594d24dfca2"
+    },
+    {
+      "path": "src/image-metadata.mjs",
+      "bytes": 7750,
+      "sha256": "d31aae1248d3bcb11fe54d179bf8f5f7b85ae9042f0ab6f3483597f6fc282f0c"
+    },
+    {
+      "path": "src/injector.mjs",
+      "bytes": 26152,
+      "sha256": "a7fe4291bb8e98b20e0b917eb1e3ac644da1dbb4ea818979847966c71f1bc0dc"
+    },
+    {
+      "path": "src/install-transaction.mjs",
+      "bytes": 62497,
+      "sha256": "7caa183f6e0ef583a4a160d4f5e72e8a0108c875e579119d80998b805363cae5"
+    },
+    {
+      "path": "src/launcher-panel-state.mjs",
+      "bytes": 2185,
+      "sha256": "2ed68ff6eeb8802c42c9f3b74bea61687c5d7ff130eb4cc335204c39d0c59d20"
+    },
+    {
+      "path": "src/legacy-migration-coordinator.mjs",
+      "bytes": 14725,
+      "sha256": "aeb81c84fb57702d6314806381416b5212987a383a38f7e482f79a0c538fb480"
+    },
+    {
+      "path": "src/lifecycle-helper.mjs",
+      "bytes": 36331,
+      "sha256": "59f15aa5ebb5a3151a53da6952c8ae7bc3bc6af8e79f153891f721f745adc1d1"
+    },
+    {
+      "path": "src/macos-app-repair.mjs",
+      "bytes": 24731,
+      "sha256": "f434c40a92f4412f98ac7be97c8bedbbcb9c5b921ab6098a9d5be53b3942c451"
+    },
+    {
+      "path": "src/macos-install-coordinator.mjs",
+      "bytes": 27125,
+      "sha256": "660aaf5f952b6ffca005d3d480301b81b34a6ca116497d31564b329dc8ed0039"
+    },
+    {
+      "path": "src/macos-install-journal.mjs",
+      "bytes": 16930,
+      "sha256": "d3af90c5a571c945258f189b91c5c258d7e3c92578b141ddf4628573351d515f"
+    },
+    {
+      "path": "src/macos-launch-agent.mjs",
+      "bytes": 133952,
+      "sha256": "f8406bfee6e2a9b12c8bbb129c81bd28bbab0e345f441ba07fad8f34d608f8f0"
+    },
+    {
+      "path": "src/macos-launcher-recovery.mjs",
+      "bytes": 25871,
+      "sha256": "344fbf158cfdb4be0fb55182b29a69c6502c60f431210aa303f6e913cfdc2e1b"
+    },
+    {
+      "path": "src/macos-launcher.mjs",
+      "bytes": 65553,
+      "sha256": "a4ee4e4049b24a79c29bf874faf77fa35eb86807ce071b0f7cb0c0cfddcbcf32"
+    },
+    {
+      "path": "src/macos-state-root.mjs",
+      "bytes": 3443,
+      "sha256": "0d29940029ae5f8c3ec19ecedee7ee628bcd485368fb0a8d94b7a92ac9627598"
+    },
+    {
+      "path": "src/managed-updates.mjs",
+      "bytes": 9111,
+      "sha256": "96094f1c2e65f42722ec2308b6664a7c36c63f54115db3aafd99ce162ef6d00f"
+    },
+    {
+      "path": "src/operation-lock.mjs",
+      "bytes": 96988,
+      "sha256": "9b08b6ba4d7e94a06136bacf09a356bdc335058af2740f994fb98677cec541a6"
+    },
+    {
+      "path": "src/outer-transaction-validator.mjs",
+      "bytes": 5210,
+      "sha256": "7d60d945eb2ec887f46a31c25777b052603eda061a3358eb418e5e074ce6bc44"
+    },
+    {
+      "path": "src/pet-installer.mjs",
+      "bytes": 18620,
+      "sha256": "8f1e4319e5ebc58ab7f7a241f0373482c09af664474efd27b3e72a4c945310e6"
+    },
+    {
+      "path": "src/process-identity.mjs",
+      "bytes": 2071,
+      "sha256": "ba1971421817202dfee2fc9e4d63344c368b39696a9cdde7a96cdd6196f54695"
+    },
+    {
+      "path": "src/products.mjs",
+      "bytes": 8753,
+      "sha256": "ed6a0eb887e4bc0c173334d75f11b0942ed94d0b3c2d8a8d9d97995b10fc30ae"
+    },
+    {
+      "path": "src/resource-limits.mjs",
+      "bytes": 5258,
+      "sha256": "9186c588c84c0ed3aa0f0cc4c2607018fcc88d7e424679a89cac08a2503a2e17"
+    },
+    {
+      "path": "src/skin-css-workbuddy.mjs",
+      "bytes": 38096,
+      "sha256": "6f4dfcff5708df63107260c6769f64c3c3cfc9170214739f788a8130527193d2"
+    },
+    {
+      "path": "src/skin-css.mjs",
+      "bytes": 8296,
+      "sha256": "aa0076fb238c2ba9e5c51ee6b71e592d629ac5992b4dc819345da69dfd3d4f42"
+    },
+    {
+      "path": "src/skin-menu.mjs",
+      "bytes": 118781,
+      "sha256": "5779d54b05c2aee4244658788a8159b9f90c8a1b21faa73a139d06755d4bbb7b"
+    },
+    {
+      "path": "src/state-store.mjs",
+      "bytes": 40652,
+      "sha256": "17450b3a9e83caf2d5221e422c641d9b531707708be0178edc5e3da7f0960f47"
+    },
+    {
+      "path": "src/studio-logger.mjs",
+      "bytes": 7795,
+      "sha256": "d3ad2b2d2f63a92fb6e963fd04d23806386e0539305929343bbaecb36e395c89"
+    },
+    {
+      "path": "src/studio-panel.mjs",
+      "bytes": 14489,
+      "sha256": "d58b569be74a3ef10d47db311ec84b80ff4a9a638d6ff0818f3d90d178089067"
+    },
+    {
+      "path": "src/studio-services.mjs",
+      "bytes": 3917,
+      "sha256": "0f661a2ba7b8684ab8f86c4bc2e96bde5a53718220e359efe73416f9eee61002"
+    },
+    {
+      "path": "src/target-classifier.mjs",
+      "bytes": 3280,
+      "sha256": "19ac4cba431c11b9c1e9dd5194e6318e7633820694628862f2a4f68b8cbee023"
+    },
+    {
+      "path": "src/theme-center-style.mjs",
+      "bytes": 13204,
+      "sha256": "72fac3447f012195899db30477fc3fc59e6b6bf4d41f675b4fee1a413055fef7"
+    },
+    {
+      "path": "src/theme-guard.mjs",
+      "bytes": 2340,
+      "sha256": "ed6fae1209d2774869d2ea33adc10827bb6b697d1922be568e350193445d1d0e"
+    },
+    {
+      "path": "src/theme-safety.mjs",
+      "bytes": 1006,
+      "sha256": "6ee45a62d7f588acbc746b1808deb042f992d1c848cf32629cc23d6ab8cf5c79"
+    },
+    {
+      "path": "src/theme-schema.mjs",
+      "bytes": 8704,
+      "sha256": "d3b81cef9080e9797ddc99004cd55d617efc19ad84a72ab61f3aaf0d60612777"
+    },
+    {
+      "path": "src/theme-store.mjs",
+      "bytes": 14209,
+      "sha256": "e4d9b3293ca772406bc0b4981d95a4d19593f39ded8920dbf523106a40f7d792"
+    },
+    {
+      "path": "src/update-adapters.mjs",
+      "bytes": 4945,
+      "sha256": "451c89e00c09b145c7c9178e9ce5cbe5d246fd7f1672ed7bd18ce8a8ea52861d"
+    },
+    {
+      "path": "src/update-check.mjs",
+      "bytes": 6181,
+      "sha256": "cc751fbd33b1a67f0d830e304959549b9f88192bf53308f75d93ea68b212ba78"
+    },
+    {
+      "path": "src/windows-runtime.mjs",
+      "bytes": 20088,
+      "sha256": "e720eea051b244b3a1122b0c315881ca4e8fb3654bc6a5f82e5477682b91da78"
+    },
+    {
+      "path": "src/windows-secure-fs.mjs",
+      "bytes": 14150,
+      "sha256": "b1e2e751d4e5c08ea147965aa1451c754b2c50c7c446c387a169c7e992301fe1"
+    },
+    {
+      "path": "test/background-handshake.test.mjs",
+      "bytes": 19609,
+      "sha256": "4bac41663da9412a0f499b151b309c407456129bef48ea8b594bab502d4104d8"
+    },
+    {
+      "path": "test/bundled-presets.test.mjs",
+      "bytes": 2437,
+      "sha256": "d980295b66ba641e9decd2513810c932a04bf91d9418ad11a680b402451454f5"
+    },
+    {
+      "path": "test/cdp-client.test.mjs",
+      "bytes": 14068,
+      "sha256": "a723c04625f025c31bf481c75074ea91a14f7306f5363757d98ee6572917e37f"
+    },
+    {
+      "path": "test/cli.test.mjs",
+      "bytes": 125548,
+      "sha256": "e95d0abd529710d05f57068fa8cc86cb5ab3addc123962b58bfcb1070d681420"
+    },
+    {
+      "path": "test/codex-app.test.mjs",
+      "bytes": 16152,
+      "sha256": "071f66e6d47445d049b433f3d41ae647b916fc9ff4f53c4b85ccd84f869ad309"
+    },
+    {
+      "path": "test/community-themes.test.mjs",
+      "bytes": 5855,
+      "sha256": "893c032ccdce4df223eb54596c6b2ca6655bebf9661ce01b8c4da93e55b4d494"
+    },
+    {
+      "path": "test/community-zip.test.mjs",
+      "bytes": 2994,
+      "sha256": "614da06b6e5b491cf4ae759f54ccac4210b7e5508d4fd9f774d071691aca65b1"
+    },
+    {
+      "path": "test/compat.test.mjs",
+      "bytes": 10452,
+      "sha256": "9d1bf19ee285cc574d55ac8ed2b6e5585a85d9be100256dc896a1801b492f6a0"
+    },
+    {
+      "path": "test/control-server.test.mjs",
+      "bytes": 50082,
+      "sha256": "6cf7aaba6e3eaaea7498f4a8ac8ff87d222099ad488831436cab67b721b022da"
+    },
+    {
+      "path": "test/controller.test.mjs",
+      "bytes": 75955,
+      "sha256": "892088402b2a2c69ac68bad596ec30041a2b64f97ee49f3f336cf17851d0a69d"
+    },
+    {
+      "path": "test/custom-pet.test.mjs",
+      "bytes": 3575,
+      "sha256": "314d6445ef42179e50a66aa8e537c58fff0542fe6c108c9975f37eae51319da5"
+    },
+    {
+      "path": "test/docs-sync.test.mjs",
+      "bytes": 4589,
+      "sha256": "780934f177580e59ac18095ea65d7185e7c94fd7465b6576a96e6ff4ac0f1182"
+    },
+    {
+      "path": "test/helpers/menu-window.mjs",
+      "bytes": 7684,
+      "sha256": "c29fba1281c20843b07be933893e40dbcbbaa35e55225b64d51ac14ed2c2de22"
+    },
+    {
+      "path": "test/image-metadata.test.mjs",
+      "bytes": 4150,
+      "sha256": "ffe948f2ed4095d040f17c24a350b6a28e0e5bc5caa4aca5717026164b1a6462"
+    },
+    {
+      "path": "test/injector.test.mjs",
+      "bytes": 17540,
+      "sha256": "578890590d549b4868220853a23d053b03db40c1e2848562c5d796806cfdb56e"
+    },
+    {
+      "path": "test/install-state-participant.test.mjs",
+      "bytes": 9019,
+      "sha256": "81c23a5424065cb23cbcc1b762c3d1a651a7b767b4499f6c8b61ab544d8279c8"
+    },
+    {
+      "path": "test/install-transaction-crash.test.mjs",
+      "bytes": 7612,
+      "sha256": "a2c44004718abe2f4d278da3f9aa207db2b7ff6caf782f77b6a3a1d9d6f9125c"
+    },
+    {
+      "path": "test/install-transaction.test.mjs",
+      "bytes": 34059,
+      "sha256": "d4a51a01f47601482b6b2bc0ae5e7d2918d017254a4c155cee0dca4198765869"
+    },
+    {
+      "path": "test/launcher-panel-state.test.mjs",
+      "bytes": 2655,
+      "sha256": "375d7ffe022fba0ad25673ba2b619778991b575fc8449ce37b73be664a0a1e6c"
+    },
+    {
+      "path": "test/legacy-migration-coordinator.test.mjs",
+      "bytes": 5735,
+      "sha256": "f427a0d5a89162b3f86a63e602d2c6bb38a78df7c7b9c8ae3cdc43ba79ecb1c0"
+    },
+    {
+      "path": "test/live-macos-acceptance-adapters.test.mjs",
+      "bytes": 40789,
+      "sha256": "dfecefb584a71da261138b10608c2e6298a500de84eedbf33d8e1b3a72ce0066"
+    },
+    {
+      "path": "test/live-macos-acceptance.mjs",
+      "bytes": 126816,
+      "sha256": "c1c79d9fe619e0c171d3f55b3396d73b307031e5ec2c587ca4117e739c47dc68"
+    },
+    {
+      "path": "test/loopback-elevation.test.mjs",
+      "bytes": 705,
+      "sha256": "8b7c8b54040aa8f413800b5e23caf6f09fa9fd28cb951e7f0b775d1e0dc41300"
+    },
+    {
+      "path": "test/macos-app-repair.test.mjs",
+      "bytes": 7265,
+      "sha256": "fb05b3d00949bcee952a8d0bcb9127ca9a5ec2bb7857c63139c1622e82883098"
+    },
+    {
+      "path": "test/macos-install-coordinator.test.mjs",
+      "bytes": 27258,
+      "sha256": "8541dce74cf6cca5110a13f52bb1a211011cd48a04af1b969d30abbede84d75c"
+    },
+    {
+      "path": "test/macos-install-journal.test.mjs",
+      "bytes": 2248,
+      "sha256": "c6aed18448378c1cc25ded85a5ef062b61da052ace5a1e553afc6dae10f6f15e"
+    },
+    {
+      "path": "test/macos-launch-agent.integration.test.mjs",
+      "bytes": 8039,
+      "sha256": "4c3197ae4dafd5da36dd700abf08238018f769d77f399d1dc86bdba432150bf6"
+    },
+    {
+      "path": "test/macos-launch-agent.test.mjs",
+      "bytes": 118855,
+      "sha256": "22380c8256b06883edd4ebd1a440a248b21f5b7920409f9632c6d2be08617e37"
+    },
+    {
+      "path": "test/macos-launcher-recovery.test.mjs",
+      "bytes": 12500,
+      "sha256": "06377b574e792d5a71d337a8acc583616fcbc92d68ddb15dcd337c4a38f8a737"
+    },
+    {
+      "path": "test/macos-launcher-scripts.test.mjs",
+      "bytes": 4750,
+      "sha256": "ba9b3f6b5404e59673e04bbccc8f073e4168f37f52285ecd16b267824f69579d"
+    },
+    {
+      "path": "test/macos-launcher.test.mjs",
+      "bytes": 32995,
+      "sha256": "4d5654a60d7e2160c7babd402e81cc728c342d1a0491dc991c251c66a0224db6"
+    },
+    {
+      "path": "test/macos-state-root.test.mjs",
+      "bytes": 2103,
+      "sha256": "79f116a4fca26e38bd030bd68557674e964bc4048452b55389e648ce302e79ce"
+    },
+    {
+      "path": "test/managed-updates.test.mjs",
+      "bytes": 6201,
+      "sha256": "c3f685dc46648fdf78c7bf3ee1f9b4d4e410d796460e42d393b551d3bbb21a80"
+    },
+    {
+      "path": "test/miku-asset.test.mjs",
+      "bytes": 3399,
+      "sha256": "7c541f215448213cc3a510afaa1506514ab1a155ee5052a6ef22abbbd375620f"
+    },
+    {
+      "path": "test/native-macos-launcher.test.mjs",
+      "bytes": 4474,
+      "sha256": "e6cb0fcff0d8d01f99224770d9c3b9e65394656d9f1a13b4583b7351e87d51fc"
+    },
+    {
+      "path": "test/operation-lock.test.mjs",
+      "bytes": 70601,
+      "sha256": "dcf5d97e2ea8b961d7a06b8c56e55d5f10d949870a63bff803b7ed6d52e19dc7"
+    },
+    {
+      "path": "test/outer-transaction-validator.test.mjs",
+      "bytes": 6454,
+      "sha256": "50aebff2eb4d8be58cd1766c71ab40ba4450b8368bc257343cf605559543e3f5"
+    },
+    {
+      "path": "test/pet-installer.test.mjs",
+      "bytes": 10167,
+      "sha256": "7679668997061734490bc82faccb8f6ee8683b69d158a492fc670ab29cbca935"
+    },
+    {
+      "path": "test/process-identity.test.mjs",
+      "bytes": 1312,
+      "sha256": "82eb2eba4c44fe7c0efd26942a7ff31e093eeb1b51c7f97b1d774f2b8fcbe995"
+    },
+    {
+      "path": "test/product-identity.test.mjs",
+      "bytes": 2832,
+      "sha256": "99487d30517100f495705fcd7b35a227e860f67ce18337fc683aee0f6fbb0f7c"
+    },
+    {
+      "path": "test/products.test.mjs",
+      "bytes": 21635,
+      "sha256": "3d0c76764feb6f451dc2df98e5b0c72ba0b9a7eb877182a1a0861e5b4196b034"
+    },
+    {
+      "path": "test/release-governance.test.mjs",
+      "bytes": 11288,
+      "sha256": "0b97bfe7a24d05dcc5ade477e23a7bd9ca3ba680140da66a3d51ac64fb8f3f11"
+    },
+    {
+      "path": "test/resource-limits.test.mjs",
+      "bytes": 3995,
+      "sha256": "1f1a4a77a13bde7f01cec3ab8995a3d90d1e8662c1cef3f15bb4719f40fce8ba"
+    },
+    {
+      "path": "test/scripts.test.mjs",
+      "bytes": 40837,
+      "sha256": "5aeffc16133359198f832221c0eb35a947fe3c627b68edde7e8d18d38a3c4661"
+    },
+    {
+      "path": "test/skill-package-runtime-manifest.test.mjs",
+      "bytes": 1956,
+      "sha256": "0ef603fe1448e994e7827941cacef2890ae67396f32cc4fbc8b803486a6bedc8"
+    },
+    {
+      "path": "test/skill-package.test.mjs",
+      "bytes": 18191,
+      "sha256": "1df8d890e280f4db8db4c4c0980c6a0c43287c00ffb1955a4ba4d1d24fd7dd82"
+    },
+    {
+      "path": "test/skin-css.test.mjs",
+      "bytes": 6359,
+      "sha256": "8a16d125c7dd9527e631f5f77273bcf8d700cbf3257ee0a109cb65f3a2cfb65b"
+    },
+    {
+      "path": "test/skin-menu.dom.test.mjs",
+      "bytes": 85191,
+      "sha256": "70b56493ec3f41dc265097c8ff951a6dec7c867a922b170ce1bff3f0e712102f"
+    },
+    {
+      "path": "test/skin-menu.test.mjs",
+      "bytes": 9122,
+      "sha256": "bcbf5fd067619121867b247fcbe06a16ac2ae05c596d9f7ecf9dbb1e17a59057"
+    },
+    {
+      "path": "test/state-store.test.mjs",
+      "bytes": 34988,
+      "sha256": "7037a84ab15327ace1ab7c601d9ac1d354948e4cd464bf8fa245d9f7f7db4faa"
+    },
+    {
+      "path": "test/studio-control.test.mjs",
+      "bytes": 1832,
+      "sha256": "27d9c178d10a59479a3856dd011c4e9c6013b1447bc284aaabe0580c7ee95a70"
+    },
+    {
+      "path": "test/studio-logger.test.mjs",
+      "bytes": 5188,
+      "sha256": "0f848e57d293cc2159e97699ac792ef49496e8477483bdad73334c8367999dbd"
+    },
+    {
+      "path": "test/studio-panel.test.mjs",
+      "bytes": 4452,
+      "sha256": "b0cc8974e2abb0fe9731ea4d0e2070027fc234ab1fb285faa0a3ff9cd62c5f3f"
+    },
+    {
+      "path": "test/sync-derived.test.mjs",
+      "bytes": 7007,
+      "sha256": "2ef1838ac72216246ab24b42361e65a44a3782f85d72f8fcaeae58dfec92a810"
+    },
+    {
+      "path": "test/target-classifier.test.mjs",
+      "bytes": 1813,
+      "sha256": "1e17268f02895533a88c1014460acb349abb7b5fb878a6094c4a8efcb54c4781"
+    },
+    {
+      "path": "test/theme-guard.test.mjs",
+      "bytes": 2598,
+      "sha256": "19e321547539a24f0795cad835a78b791c577e37eb79fe4dccf361c2cbaac547"
+    },
+    {
+      "path": "test/theme-save-perf.test.mjs",
+      "bytes": 12686,
+      "sha256": "6e9f90b817c131c79b600b04a03b359349590b42ad7b8b73c7dae218cb381a38"
+    },
+    {
+      "path": "test/theme-schema.test.mjs",
+      "bytes": 9124,
+      "sha256": "fc7a4f22940777e2a66161616ff4e0c357a6acc4404f1d86a63e57b3f2115908"
+    },
+    {
+      "path": "test/theme-store.test.mjs",
+      "bytes": 10313,
+      "sha256": "72b08a54b1476c4e923e009b624487b196cd7b24f689bfcb3d58ca08b4041ca5"
+    },
+    {
+      "path": "test/update-adapters.test.mjs",
+      "bytes": 2035,
+      "sha256": "53d9a57df1930388ca8c3006d617d54588d11a2383beda3dfb876edb78136454"
+    },
+    {
+      "path": "test/update-check.test.mjs",
+      "bytes": 6538,
+      "sha256": "5ce2bf807aa765bc14f04d313a0497fd8b5600e5829ca0835af37e4ac2fd064d"
+    },
+    {
+      "path": "test/windows-installer-contract.test.mjs",
+      "bytes": 5214,
+      "sha256": "da9b398cb57dd041261da2d78ed07edfad443005ab3a6a64046856f7191fd984"
+    },
+    {
+      "path": "test/windows-launcher-contract.test.mjs",
+      "bytes": 3427,
+      "sha256": "062ae5488950c4f4cbba06532ca4c5532f3bd57abeceda74449b88dda55b1f98"
+    },
+    {
+      "path": "test/windows-node-cli-contract.test.mjs",
+      "bytes": 11553,
+      "sha256": "4cb012d3ee4c15b5b2abf6c4526d5797e9f08dc4815ad1f76a9fb1c9e7c14282"
+    },
+    {
+      "path": "test/windows-powershell-security-contract.test.mjs",
+      "bytes": 2776,
+      "sha256": "5a82f7fd93418537a7c6fc129f61250fa28a8d807720c27b5370c720e21f93e3"
+    },
+    {
+      "path": "test/windows-runtime.test.mjs",
+      "bytes": 16816,
+      "sha256": "0171d2f1fcd6709da067e06883806318b7df11f8bee412169c1e037097fbf88d"
+    },
+    {
+      "path": "test/windows/entrypoints.test.ps1",
+      "bytes": 102967,
+      "sha256": "4acb7e202b79e166b828d2bba26bb6acce136ccf77f8bd4ae5f431180a5833ae"
+    },
+    {
+      "path": "test/windows/installer.test.ps1",
+      "bytes": 11584,
+      "sha256": "52c75ce1b5e2a0efdebc0a443685514249fa949793d3283957b100214640712a"
+    },
+    {
+      "path": "test/windows/node-cli.test.ps1",
+      "bytes": 323,
+      "sha256": "2b3c4f8cb026edcb0a832c9931dd3bb28ad475b685758c969951ef73e0be3537"
+    },
+    {
+      "path": "test/windows/run-tests.ps1",
+      "bytes": 944,
+      "sha256": "6fce8d60dcde21cc5997bae165448a17a1d38604159b549b5caab260109a804b"
+    },
+    {
+      "path": "test/windows/scheduled-task.test.ps1",
+      "bytes": 36666,
+      "sha256": "d17e5940aaed90aeec257ea0fbe098a9b5e6beb1733d20492556232671207cb5"
+    },
+    {
+      "path": "test/windows/TestHelpers.ps1",
+      "bytes": 2160,
+      "sha256": "5eaec7437fb2cb3c85d3bbeb17bd38f7194f136cd1d8e317cc976521666f7e3d"
+    },
+    {
+      "path": "themes/caishen-readable/hero.webp",
+      "bytes": 47868,
+      "sha256": "657a9ad8061edcf890b54a9147f97b713ca96ccd1e7ad8a5c6cc86041a1c1506"
+    },
+    {
+      "path": "themes/caishen-readable/theme.json",
+      "bytes": 522,
+      "sha256": "5acf7a737d5ed93975d52523356b3ae15a94c9144386274b2520beba0ee0c0df"
+    },
+    {
+      "path": "themes/dalao-dianyan/hero.webp",
+      "bytes": 55670,
+      "sha256": "489390d9ad49c303438187735e827620778b4e84cb036a8d884d1792ab3ec33e"
+    },
+    {
+      "path": "themes/dalao-dianyan/theme.json",
+      "bytes": 286,
+      "sha256": "edde4f621f2f258b7cde9bc3b187aa59464204ad13ca69ba922424f84b71ce13"
+    },
+    {
+      "path": "themes/deepspace-dawn/hero.webp",
+      "bytes": 118070,
+      "sha256": "8d0b6d47bcbc6d39ecc91a897742b211fa58be8b0b9f8334c612dbeb8026089e"
+    },
+    {
+      "path": "themes/deepspace-dawn/theme.json",
+      "bytes": 294,
+      "sha256": "232b38593a51f50fa43b749fee17566da0fbcbc5c1dc3b55880e3ad39a2b85bd"
+    },
+    {
+      "path": "themes/deepspace-star/hero.webp",
+      "bytes": 146160,
+      "sha256": "f54f01c3190e0a40984de0d16913681870f2f457fd3f8a0a4c998a89a2928fc0"
+    },
+    {
+      "path": "themes/deepspace-star/theme.json",
+      "bytes": 293,
+      "sha256": "d2b17d6805bcfe36af2d44afdad6954452bbd1f04ee23ef1c1cd0e714971f093"
+    },
+    {
+      "path": "themes/dragonball-nimbus/hero.webp",
+      "bytes": 160720,
+      "sha256": "b57f16fb42e67d0255c48e6039a34ac5e3e987773437545b5a7da486b16bbc4f"
+    },
+    {
+      "path": "themes/dragonball-nimbus/theme.json",
+      "bytes": 361,
+      "sha256": "4248dfa232397adb1846edad8085bfd272a3c31680bc0fe057ab5c3362d86675"
+    },
+    {
+      "path": "themes/dragonball-super-saiyan/hero.webp",
+      "bytes": 177066,
+      "sha256": "9b05d1b74abc7936ed2d4f5b80f1aa9f284dd0e5dd7817c2ce7d7a1e52ea473e"
+    },
+    {
+      "path": "themes/dragonball-super-saiyan/theme.json",
+      "bytes": 372,
+      "sha256": "80bec1f876a6e2e377d546d7617bf290dcf5e2f9afdd84b77ded81f2129e1a8c"
+    },
+    {
+      "path": "themes/genshin-dawn/hero.webp",
+      "bytes": 223390,
+      "sha256": "75f0ceb98028492d88bdeca77da955a1b9d06d09b2dddb0cc3a5301c91621773"
+    },
+    {
+      "path": "themes/genshin-dawn/theme.json",
+      "bytes": 287,
+      "sha256": "ca6468d77b5a1627e51dff25d3d7499774746e36b571afab57a7401cb694c430"
+    },
+    {
+      "path": "themes/genshin-night/hero.webp",
+      "bytes": 193898,
+      "sha256": "67471c344600b94bd3379afae8f2c495ae47b91992debe53e24fe64032dd2818"
+    },
+    {
+      "path": "themes/genshin-night/theme.json",
+      "bytes": 287,
+      "sha256": "9c72402cb73faa9d1a139e6392d14e94c2b68faf2560cb856c1f0ed7f2e67817"
+    },
+    {
+      "path": "themes/miku-488137/hero.webp",
+      "bytes": 431440,
+      "sha256": "bf9eff92044479c804c2ca6fc5b44008081eb59092e1cb5232aeb7f4b89afc26"
+    },
+    {
+      "path": "themes/miku-488137/logo.webp",
+      "bytes": 240116,
+      "sha256": "000e6e7a4f03fb8739acd4c357d8cbbf92bcb548ddb2be43ae31746018a02ad0"
+    },
+    {
+      "path": "themes/miku-488137/polaroid.webp",
+      "bytes": 76534,
+      "sha256": "99d4f69e919606abb89c2f0e00abcf5113b9393f09a52eda1dc9971b562f9b5d"
+    },
+    {
+      "path": "themes/miku-488137/theme.json",
+      "bytes": 335,
+      "sha256": "aff1e59b45059f5a9c7c58ecaa015ed8cc92576de0abb7f39dff46a1b07ac7da"
+    },
+    {
+      "path": "themes/naruto-hokage/hero.webp",
+      "bytes": 168474,
+      "sha256": "716ff86f626f02e6cd935b650fabeff6c185173eaa25e14e6f1490c4d32d3362"
+    },
+    {
+      "path": "themes/naruto-hokage/theme.json",
+      "bytes": 287,
+      "sha256": "ca155f92c31d12cdbdb583210b79e510867de2396fb93261a1d2014846e87673"
+    },
+    {
+      "path": "themes/naruto-sasuke/hero.webp",
+      "bytes": 95260,
+      "sha256": "e0b3a5cae4b4406a2168cda84c0723299ff6c0280e5e90e5eba58c7b989753b5"
+    },
+    {
+      "path": "themes/naruto-sasuke/theme.json",
+      "bytes": 287,
+      "sha256": "68d1574f5d3877d73dabfe35965a9f0d92ce57d069d82eaadbb77ea8a301c63c"
+    },
+    {
+      "path": "themes/wuthering-echo/hero.webp",
+      "bytes": 145054,
+      "sha256": "d85fabf57ce3ceed3e3f8279898136469b65495c4379f9f471402d3c9541beed"
+    },
+    {
+      "path": "themes/wuthering-echo/theme.json",
+      "bytes": 288,
+      "sha256": "1b31a9e37d0f4be12ed506e7c997244ebcae8843e76ae2e097790ff30369a6c3"
+    },
+    {
+      "path": "themes/wuthering-tide/hero.webp",
+      "bytes": 140348,
+      "sha256": "635ca6e909ece47f426344720599745e07ec324bb68fb17dca0dc672b09162fd"
+    },
+    {
+      "path": "themes/wuthering-tide/theme.json",
+      "bytes": 288,
+      "sha256": "7025c69e453530951a6668f403195b48625e42916d8be8a5f25fe1c0c5877373"
+    },
+    {
+      "path": "tools/inspect-fork.ps1",
+      "bytes": 5462,
+      "sha256": "05d6e3c65d2533d9d4e3ba70d29901127760e80a21def5402db3424e3ca2d8db"
+    },
+    {
+      "path": "tools/preview-studio.mjs",
+      "bytes": 4930,
+      "sha256": "9e51db5e6490deacc52013fc48402eea7f87b1fd78cf4f12893241974c162b3d"
+    },
+    {
+      "path": "tools/smoke-community.mjs",
+      "bytes": 2067,
+      "sha256": "0236c06cdb5ceddb85c7c261aa59662b8f2acdea2ffff6c72c98aa765e13fd35"
+    }
+  ]
+}

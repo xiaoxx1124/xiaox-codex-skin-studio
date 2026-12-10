@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "compiler": "Microsoft.NET Framework csc.exe",
+  "files": [
+    {
+      "name": "XiaoxCodexController.exe",
+      "size": 116224,
+      "sha256": "9e51dca0c716acf2570a150336eefebb04143105a8c2d43fdca75cef1b21db1c",
+      "subsystem": 2
+    },
+    {
+      "name": "XiaoxCodexLauncher.exe",
+      "size": 114688,
+      "sha256": "70b0e35df29e8e1360471362f6b2c8f8bd17fe7327f3e0a65b31efc194c9833b",
+      "subsystem": 2
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": "24.19.0",
+  "sourceUrl": "https://nodejs.org/dist/v24.19.0/node-v24.19.0-win-x64.zip",
+  "entryPath": "node-v24.19.0-win-x64/LICENSE",
+  "retrieval": "Partial HTTPS Range requests: ZIP directory, LICENSE local header and compressed LICENSE bytes only. Each response verified as HTTP 206 with exact Content-Range. No executable entry downloaded or executed. Complete ZIP SHA256 was not computed.",
+  "archiveBytes": 37304352,
+  "licenseBytes": 160552,
+  "licenseSha256": "d9c4eeda951d6d08f4aa1316b61aafcf67e6da5f79b18f8edeb56fa6abdc038c",
+  "licenseZipCrc32": "3717cdf1"
+}
